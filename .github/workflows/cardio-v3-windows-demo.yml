@@ -1,0 +1,66 @@
+name: CardioPrognoz Windows demonstration
+on:
+  push:
+    branches: [lz12/site-ai-help]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  windows-demo:
+    runs-on: windows-latest
+    timeout-minutes: 14
+    defaults:
+      run:
+        working-directory: CardioPrognoz_V3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Windows launcher and verify the live website
+        shell: pwsh
+        run: |
+          # CI creates the demo account programmatically after checking server startup.
+          New-Item -ItemType Directory -Path instance -Force | Out-Null
+          New-Item -ItemType File -Path instance/ai-launch-initialized -Force | Out-Null
+          New-Item -ItemType File -Path instance/empty-stdin -Force | Out-Null
+          $launch = @{
+            FilePath = 'cmd.exe'
+            ArgumentList = '/d','/c','start_with_ai.cmd'
+            PassThru = $true
+            RedirectStandardInput = 'instance/empty-stdin'
+            RedirectStandardOutput = 'instance/windows-launch.log'
+            RedirectStandardError = 'instance/windows-launch-errors.log'
+          }
+          $server = Start-Process @launch
+          try {
+            $deadline = (Get-Date).AddMinutes(9)
+            $ready = $false
+            do {
+              if ($server.HasExited) { throw 'Windows launcher exited before the site started.' }
+              try {
+                $response = Invoke-WebRequest http://127.0.0.1:5000/login -TimeoutSec 3
+                $ready = $response.StatusCode -eq 200
+              } catch {
+                Start-Sleep -Seconds 3
+              }
+            } until ($ready -or (Get-Date) -ge $deadline)
+            if (-not $ready) { throw 'Website startup timed out.' }
+            & .\.venv\Scripts\python.exe -m pip install 'playwright>=1.50,<2'
+            if ($LASTEXITCODE -ne 0) { throw 'Failed to install the browser test driver.' }
+            & .\.venv\Scripts\python.exe check_windows_demo.py
+            if ($LASTEXITCODE -ne 0) { throw 'Windows browser checks failed.' }
+          } finally {
+            if (-not $server.HasExited) { taskkill /pid $server.Id /t /f | Out-Null }
+            Get-Content instance/windows-launch.log
+            Get-Content instance/windows-launch-errors.log
+          }
+      - name: Save demo evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cardio-windows-demonstration
+          path: |
+            CardioPrognoz_V3/instance/windows-demo.png
+            CardioPrognoz_V3/instance/windows-launch.log
+            CardioPrognoz_V3/instance/windows-launch-errors.log

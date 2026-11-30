@@ -2,8 +2,13 @@
 setlocal
 cd /d "%~dp0"
 if not exist ".venv\Scripts\python.exe" (
-    where py >nul 2>nul || goto error
-    py -3.11 -m venv .venv || goto error
+    py -3.11 -c "import sys" >nul 2>nul
+    if errorlevel 1 (
+        python -c "import sys; sys.exit(sys.version_info[:2] != (3, 11))" >nul 2>nul || goto error
+        python -m venv .venv || goto error
+    ) else (
+        py -3.11 -m venv .venv || goto error
+    )
 )
 set "cardio_python=.venv\Scripts\python.exe"
 "%cardio_python%" -m pip install -r requirements.txt -r requirements-help.txt || goto error
