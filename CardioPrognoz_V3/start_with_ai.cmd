@@ -1,5 +1,6 @@
 @echo off
 setlocal
+set "PYTHONUTF8=1"
 cd /d "%~dp0"
 if not exist ".venv\Scripts\python.exe" (
     py -3.11 -c "import sys" >nul 2>nul

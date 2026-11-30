@@ -1,4 +1,4 @@
-# Совместимо с CPython 3.10 и 3.11 (Windows x64); модель обучена на sklearn 1.6.1.
+# Compatible with CPython 3.10 and 3.11 (Windows x64). Model trained with scikit-learn 1.6.1.
 Flask>=3.0,<4.0
 scikit-learn==1.6.1
 numpy==2.1.3
