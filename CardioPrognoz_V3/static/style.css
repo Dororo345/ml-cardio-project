@@ -193,3 +193,21 @@ button:disabled {
 .mock-form select,.mock-form input[type=file] { padding:11px; border:1px solid #cbd5e1; border-radius:8px; background:#fff; max-width:100%; }
 .mock-form input[type=file] { flex:1; min-width:200px; }
 .card a { color:#0f766e; font-weight:600; }
+
+.help-card { max-width: 740px; margin-inline: auto; }
+.help-form { display: grid; gap: 10px; margin: 20px 0; }
+.help-form label { font-weight: 600; }
+.help-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    font: inherit;
+    resize: vertical;
+}
+.help-form textarea:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+.help-form button { justify-self: start; }
+.help-answer li + li { margin-top: 7px; }
+.help-topics { margin-top: 20px; }
+.help-topics details { margin: 10px 0 0 16px; }
+.help-topics summary { cursor: pointer; }

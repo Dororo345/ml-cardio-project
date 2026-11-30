@@ -21,6 +21,7 @@
         {% if current_user %}
             <span>Пользователь: <strong>{{ current_user['username'] }}</strong></span>
             <a href="{{ url_for('integration_page') }}">Тестовая интеграция / импорт CSV</a>
+            <a href="{{ url_for('site_help') }}">ИИ-помощник</a>
             {% if current_user['role'] == 'admin' %}<a href="{{ url_for('admin') }}">Управление аккаунтами</a>{% endif %}
             <form method="post" action="{{ url_for('logout') }}">
                 <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">

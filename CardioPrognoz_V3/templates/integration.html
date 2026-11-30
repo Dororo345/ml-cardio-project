@@ -10,6 +10,7 @@
 <nav class="account-nav" aria-label="Навигация">
     <span>Пользователь: <strong>{{ current_user['username'] }}</strong></span>
     <div class="links"><a href="{{ url_for('home') }}">Расчёт вручную</a>
+            <a href="{{ url_for('site_help') }}">ИИ-помощник</a>
         {% if current_user['role'] == 'admin' %}<a href="{{ url_for('admin') }}">Администрирование</a>{% endif %}
         <form method="post" action="{{ url_for('logout') }}">
         <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">

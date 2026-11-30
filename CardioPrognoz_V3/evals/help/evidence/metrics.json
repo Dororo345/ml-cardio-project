@@ -1,0 +1,47 @@
+{
+  "keywords": {
+    "correct": 18,
+    "total": 40,
+    "macro_f1": 0.43746603746603746,
+    "ood_correct": 8,
+    "ood_total": 8,
+    "median_ms": 0.28,
+    "mean_question_tokens": 16.925
+  },
+  "semantic": {
+    "correct": 25,
+    "total": 40,
+    "macro_f1": 0.6257335257335258,
+    "ood_correct": 7,
+    "ood_total": 8,
+    "median_ms": 3.22,
+    "mean_question_tokens": 16.925
+  },
+  "hybrid": {
+    "correct": 26,
+    "total": 40,
+    "macro_f1": 0.6537999037999038,
+    "ood_correct": 7,
+    "ood_total": 8,
+    "median_ms": 4.43,
+    "mean_question_tokens": 16.925
+  },
+  "qwen_zero_shot": {
+    "correct": 5,
+    "total": 40,
+    "macro_f1": 0.06628154454241411,
+    "ood_correct": 0,
+    "ood_total": 8,
+    "median_ms": 488.19,
+    "mean_question_tokens": 16.925
+  },
+  "qwen_few_shot": {
+    "correct": 6,
+    "total": 40,
+    "macro_f1": 0.08422939068100359,
+    "ood_correct": 0,
+    "ood_total": 8,
+    "median_ms": 787.06,
+    "mean_question_tokens": 16.925
+  }
+}

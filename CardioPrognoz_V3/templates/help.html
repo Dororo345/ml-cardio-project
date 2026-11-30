@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ИИ-помощник · КардиоПрогноз</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><h1>♥ КардиоПрогноз</h1><p>Справка по учебному сайту</p></header>
+<nav class="account-nav" aria-label="Навигация">
+    <a href="{{ url_for('home') }}">Расчёт вручную</a>
+    <div class="links">
+        <a href="{{ url_for('integration_page') }}">Тестовая интеграция / импорт CSV</a>
+        <form method="post" action="{{ url_for('logout') }}">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <button type="submit" class="small-button">Выйти</button>
+        </form>
+    </div>
+</nav>
+<main class="container">
+    <section class="card help-card">
+        <h2>ИИ-помощник</h2>
+        <p class="description" id="help-scope">Задайте вопрос о работе сайта на русском или казахском. Используйте учебные примеры без личных данных.</p>
+        <form method="post" action="{{ url_for('site_help', _anchor='help-answer') }}" class="help-form">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <label for="question">Ваш вопрос</label>
+            <textarea id="question" name="question" rows="3" maxlength="{{ limit }}" required
+                aria-describedby="help-scope" placeholder="Хочу попробовать загрузку, но у меня нет файла.">{{ question|default('') }}</textarea>
+            <button type="submit" class="primary">Найти ответ</button>
+        </form>
+        {% if form_error %}
+        <p id="help-answer" class="notice error-message" role="alert">{{ form_error }}</p>
+        {% elif mode %}
+        <section id="help-answer" class="result help-answer" aria-live="polite">
+            {% if mode == 'semantic' %}
+            <p class="muted">Ответ из справки, подобранный ИИ</p>
+            {% else %}
+            <p class="muted">ИИ-поиск недоступен. Использован поиск по ключевым словам.</p>
+            {% endif %}
+            {% if article %}
+            <h3>{{ article.title }}</h3>
+            <ol>{% for step in article.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+            <a href="{{ url_for(article.endpoint) }}">{{ article.link }}</a>
+            {% else %}
+            <h3>Подходящая инструкция не найдена</h3>
+            <p>Уточните, что вы хотите сделать на сайте, например загрузить учебный CSV или запустить тестовый обмен.</p>
+            {% endif %}
+        </section>
+        {% endif %}
+        <details class="help-topics">
+            <summary>Все инструкции</summary>
+            {% for topic in topics %}
+            <details>
+                <summary>{{ topic.title }}</summary>
+                <ol>{% for step in topic.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+                <p><a href="{{ url_for(topic.endpoint) }}">{{ topic.link }}</a></p>
+            </details>
+            {% endfor %}
+        </details>
+    </section>
+</main>
+</body>
+</html>

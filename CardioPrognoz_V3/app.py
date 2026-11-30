@@ -11,6 +11,10 @@ from accounts import login_required, register_accounts, require_csrf
 from validation import check_anomalies
 from feature_contract import InputError, normalize_values
 import integration
+from help_articles import ARTICLES
+from help_search import (
+    MAX_QUESTION_LENGTH, MODEL_DIR, HelpModelUnavailable, keyword_answer, load_search,
+)
 
 app = Flask(__name__)
 register_accounts(app)
@@ -70,6 +74,30 @@ def score_synthetic_values(values):
         "predicted_class": int(probability >= 0.5),
         "warnings": check_anomalies(values),
     }
+
+
+@app.route("/help", methods=["GET", "POST"])
+@login_required
+def site_help():
+    if request.method == "GET":
+        return render_template("help.html", limit=MAX_QUESTION_LENGTH, topics=ARTICLES)
+    require_csrf()
+    question = request.form.get("question", "").strip()
+    if not 1 <= len(question) <= MAX_QUESTION_LENGTH:
+        return render_template(
+            "help.html", limit=MAX_QUESTION_LENGTH, topics=ARTICLES,
+            form_error=f"Введите вопрос длиной от 1 до {MAX_QUESTION_LENGTH} символов.",
+        ), 400
+    mode = "semantic"
+    try:
+        article = load_search(app.config.get("HELP_MODEL_DIR", MODEL_DIR)).answer(question)
+    except HelpModelUnavailable:
+        article = keyword_answer(question)
+        mode = "keywords"
+    return render_template(
+        "help.html", limit=MAX_QUESTION_LENGTH, topics=ARTICLES,
+        question=question, article=article, mode=mode,
+    )
 
 
 @app.route("/integration", methods=["GET"])

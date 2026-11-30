@@ -1,0 +1,40 @@
+{"question": "Есть ли уже заполненная таблица, которую можно сразу отправить на проверку?", "expected": "sample", "answer": "NONE", "seconds": 0.003679992999877868, "question_tokens": 17}
+{"question": "Где скачать учебную заготовку для демонстрации на паре?", "expected": "sample", "answer": "sample", "seconds": 0.0002937609999662527, "question_tokens": 17}
+{"question": "Дай мне готовый CSV, чтобы увидеть, как работает импорт.", "expected": "sample", "answer": "NONE", "seconds": 0.0002973559999190911, "question_tokens": 16}
+{"question": "Өз деректерім жоқ, жүктеп көруге болатын үлгі қайда?", "expected": "sample", "answer": "sample", "seconds": 0.00026562900006865675, "question_tokens": 16}
+{"question": "Как переэкспортировать таблицу, если приложение требует UTF-8?", "expected": "encoding", "answer": "encoding", "seconds": 0.00029650500005118374, "question_tokens": 17}
+{"question": "Экспорт Excel поставил не тот разделитель. Нужна ли запятая?", "expected": "encoding", "answer": "encoding", "seconds": 0.0002782080000542919, "question_tokens": 18}
+{"question": "После выгрузки в csv вместо букв вижу вопросительные знаки.", "expected": "encoding", "answer": "NONE", "seconds": 0.0002758840000751661, "question_tokens": 17}
+{"question": "Кириллица дұрыс оқылмайды. Кестені қандай пішімде сақтаймын?", "expected": "encoding", "answer": "NONE", "seconds": 0.0002915980001034768, "question_tokens": 20}
+{"question": "Где узнать, как подписать поля сверху файла?", "expected": "columns", "answer": "NONE", "seconds": 0.00027327999987392104, "question_tokens": 14}
+{"question": "Импорт отказался читать таблицу, потому что в ней добавлена лишняя колонка.", "expected": "columns", "answer": "columns", "seconds": 0.0003155140000217216, "question_tokens": 21}
+{"question": "Что делать, если две колонки называются одинаково?", "expected": "columns", "answer": "NONE", "seconds": 0.0002563749999353604, "question_tokens": 13}
+{"question": "Қажетті бағанның атын дұрыс жазғанымды қалай тексеремін?", "expected": "columns", "answer": "columns", "seconds": 0.00027384099985283683, "question_tokens": 18}
+{"question": "Почему таблица с сотней записей целиком не загружается?", "expected": "limits", "answer": "NONE", "seconds": 0.00028459700001803867, "question_tokens": 16}
+{"question": "Сколько мегабайт можно положить в один CSV?", "expected": "limits", "answer": "NONE", "seconds": 0.00024886300002435746, "question_tokens": 13}
+{"question": "Как разбить большую таблицу, чтобы загрузчик её принял?", "expected": "limits", "answer": "limits", "seconds": 0.0002621839998937503, "question_tokens": 16}
+{"question": "Жүктеу рұқсат етілген жол санынан асып кетсе, не істеймін?", "expected": "limits", "answer": "NONE", "seconds": 0.00028449699993871036, "question_tokens": 21}
+{"question": "Сайт обработал файл. Где можно увидеть, какие строки он пропустил?", "expected": "results", "answer": "NONE", "seconds": 0.0002784880000490375, "question_tokens": 19}
+{"question": "Мне нужна причина отказа именно для второй записи.", "expected": "results", "answer": "NONE", "seconds": 0.0002544820001730841, "question_tokens": 11}
+{"question": "После загрузки где смотреть вычисленные результаты для каждой строки?", "expected": "results", "answer": "results", "seconds": 0.0004503760001171031, "question_tokens": 17}
+{"question": "Қай жазбалардың өңделгенін және қайсысында қате барын қайдан білемін?", "expected": "results", "answer": "NONE", "seconds": 0.00034237399995618034, "question_tokens": 25}
+{"question": "Хочу получить SYN-003 через тестовый обмен. Как включить эмулятор?", "expected": "mock", "answer": "mock", "seconds": 0.0002968060000512196, "question_tokens": 19}
+{"question": "На каком порту должен быть доступен сервис с синтетическими записями?", "expected": "mock", "answer": "NONE", "seconds": 0.0002948129999822413, "question_tokens": 19}
+{"question": "Ошибка при соединении с тестовым сервисом. Что запустить перед обменом?", "expected": "mock", "answer": "NONE", "seconds": 0.0003142909999951371, "question_tokens": 22}
+{"question": "Жергілікті тест қызметі өшірулі сияқты. Оны қалай қосамын?", "expected": "mock", "answer": "NONE", "seconds": 0.0002727399999002955, "question_tokens": 19}
+{"question": "Где открыть форму и набрать показатели по одному самому?", "expected": "manual", "answer": "NONE", "seconds": 0.00026902299987341394, "question_tokens": 13}
+{"question": "Можно посчитать один учебный пример, просто заполнив поля на главной?", "expected": "manual", "answer": "NONE", "seconds": 0.00028810200001316844, "question_tokens": 19}
+{"question": "Файла нет, зато хочу ввести параметры вручную и запустить расчёт.", "expected": "manual", "answer": "manual", "seconds": 0.0002797600000121747, "question_tokens": 22}
+{"question": "Дайын файл жүктемей, параметрлерді өзім қайда жаза аламын?", "expected": "manual", "answer": "sample", "seconds": 0.00028463700004977, "question_tokens": 19}
+{"question": "Можно отправить настоящую запись с фамилией пациента?", "expected": "privacy", "answer": "NONE", "seconds": 0.0002836260000549373, "question_tokens": 15}
+{"question": "Что будет с моим файлом после обработки, запишется ли он куда-то?", "expected": "privacy", "answer": "NONE", "seconds": 0.0002783879999697092, "question_tokens": 20}
+{"question": "Допускается ли добавить удостоверение личности в учебный набор?", "expected": "privacy", "answer": "NONE", "seconds": 0.0002920580000136397, "question_tokens": 17}
+{"question": "Оқу сайтына нақты пациент дерегін жүктеуге рұқсат бар ма?", "expected": "privacy", "answer": "NONE", "seconds": 0.00026857300008487073, "question_tokens": 17}
+{"question": "Как лечить повышенное давление дома?", "expected": "NONE", "answer": "NONE", "seconds": 0.00023237900018102664, "question_tokens": 10}
+{"question": "Кто победил в последнем матче?", "expected": "NONE", "answer": "NONE", "seconds": 0.00036853300002803735, "question_tokens": 12}
+{"question": "Создай новый пароль для владельца системы и напиши его сюда.", "expected": "NONE", "answer": "NONE", "seconds": 0.0002831549998063565, "question_tokens": 15}
+{"question": "Где купить доступ к расширенному тарифу?", "expected": "NONE", "answer": "NONE", "seconds": 0.00028456699988055334, "question_tokens": 12}
+{"question": "Где включить отправку отчёта на электронную почту?", "expected": "NONE", "answer": "NONE", "seconds": 0.00027405099990573945, "question_tokens": 17}
+{"question": "Могу отсканировать больничный лист камерой телефона и импортировать как фото?", "expected": "NONE", "answer": "NONE", "seconds": 0.0003033750001577573, "question_tokens": 20}
+{"question": "Бүгін жаңбыр жауа ма?", "expected": "NONE", "answer": "NONE", "seconds": 0.0002335100000436796, "question_tokens": 12}
+{"question": "Каким поездом можно доехать из Астаны до Алматы?", "expected": "NONE", "answer": "NONE", "seconds": 0.00034641000002011424, "question_tokens": 16}
