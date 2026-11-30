@@ -20,6 +20,14 @@ jobs:
       - name: Run Windows launcher and verify the live website
         shell: pwsh
         run: |
+          $original = (Get-Location).Path
+          $archiveFolder = 'ml-cardio-project-' + $env:GITHUB_SHA
+          $nestedProject = Join-Path $env:RUNNER_TEMP "$archiveFolder/$archiveFolder/CardioPrognoz_V3"
+          New-Item -ItemType Directory -Path $nestedProject -Force | Out-Null
+          Copy-Item -Path (Join-Path $original '*') -Destination $nestedProject -Recurse -Force
+          Set-Location $nestedProject
+          if ((Get-Location).Path.Length -lt 130) { throw 'The fixture must use a long project path.' }
+          $demoPython = Join-Path $env:LOCALAPPDATA 'CardioPrognoz/venv-ai/Scripts/python.exe'
           # CI creates the demo account programmatically after checking server startup.
           New-Item -ItemType Directory -Path instance -Force | Out-Null
           New-Item -ItemType File -Path instance/ai-launch-initialized -Force | Out-Null
@@ -28,6 +36,7 @@ jobs:
             FilePath = 'cmd.exe'
             ArgumentList = '/d','/c','start_with_ai.cmd'
             PassThru = $true
+            WorkingDirectory = $nestedProject
             RedirectStandardInput = 'instance/empty-stdin'
             RedirectStandardOutput = 'instance/windows-launch.log'
             RedirectStandardError = 'instance/windows-launch-errors.log'
@@ -46,14 +55,19 @@ jobs:
               }
             } until ($ready -or (Get-Date) -ge $deadline)
             if (-not $ready) { throw 'Website startup timed out.' }
-            & .\.venv\Scripts\python.exe -m pip install 'playwright>=1.50,<2'
+            if ((Test-Path .venv) -or (-not (Test-Path $demoPython))) {
+              throw 'The launcher must use the short virtual environment for the long project path.'
+            }
+            & $demoPython -m pip install 'playwright>=1.50,<2'
             if ($LASTEXITCODE -ne 0) { throw 'Failed to install the browser test driver.' }
-            & .\.venv\Scripts\python.exe check_windows_demo.py
+            & $demoPython check_windows_demo.py
             if ($LASTEXITCODE -ne 0) { throw 'Windows browser checks failed.' }
           } finally {
             if (-not $server.HasExited) { taskkill /pid $server.Id /t /f | Out-Null }
             Get-Content instance/windows-launch.log
             Get-Content instance/windows-launch-errors.log
+            New-Item -ItemType Directory -Path (Join-Path $original 'instance') -Force | Out-Null
+            Copy-Item -Path instance/windows-* -Destination (Join-Path $original 'instance') -Force
           }
       - name: Save demo evidence
         if: always()
