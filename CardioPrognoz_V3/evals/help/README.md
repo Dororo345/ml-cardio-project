@@ -76,3 +76,15 @@ python evals/help/run.py --output eval-run
 [Тариф эмбеддингов](https://developers.openai.com/api/docs/models/text-embedding-3-small) ·
 [Тариф CPU VM](https://www.digitalocean.com/pricing/droplets) ·
 [Веса MiniLM](https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2)
+
+## Демонстрация в GitHub Actions
+
+Workflow **LZ12 - Five AI approaches** выполняет новый прогон всех пяти
+подходов на GitHub runner. На странице завершённого запуска показана таблица
+результатов. В шаге **Run all five approaches and calculate metrics** доступны
+логи. В артефакте **lz12-five-approaches** сохраняются новые ответы на все
+вопросы, метрики, параметры, контрольные суммы и журнал сервера Qwen.
+Владелец репозитория может повторить завершённый запуск кнопкой
+**Re-run all jobs**. Данные моделей загружаются на runner автоматически.
+Задержка отражает оборудование runner, ответы Qwen могут отличаться
+между платформами.
