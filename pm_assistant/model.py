@@ -10,7 +10,8 @@ def ask(catalog, version='v2', backend='llama', endpoint='http://127.0.0.1:18913
     if parsed.scheme != 'http' or parsed.hostname not in ('127.0.0.1', 'localhost', '::1') or parsed.username or parsed.password:
         raise ValueError('Only local model endpoints allowed')
     prompt = (Path(__file__).parent / 'prompts' / f'{version}.txt').read_text(encoding='utf-8')
-    prompt += '\nКАТАЛОГ:\n' + json.dumps(catalog, ensure_ascii=False)
+    data = [{k: c[k] for k in ('id', 'options')} for c in catalog] if version in ('v3', 'v4') else catalog
+    prompt += ('\nINPUT:\n' if version in ('v3', 'v4') else '\nКАТАЛОГ:\n') + json.dumps(data, ensure_ascii=False)
     if backend == 'ollama':
         path = '/api/generate'
         payload = {'model': model, 'prompt': prompt, 'stream': False,

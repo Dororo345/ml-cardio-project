@@ -14,7 +14,7 @@ def save(path, data):
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 
 
-def run(snapshot, start, end, output, scope=None, backend='none', endpoint='http://127.0.0.1:18913', version='v2'):
+def run(snapshot, start, end, output, scope=None, backend='none', endpoint='http://127.0.0.1:18913', version='v4'):
     began = time.perf_counter()
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
@@ -26,7 +26,19 @@ def run(snapshot, start, end, output, scope=None, backend='none', endpoint='http
     model_start = time.perf_counter()
     if backend != 'none':
         try:
-            raw = ask(catalog, version, backend, endpoint)
+            if version == 'v4':
+                entries = []
+                for index, claim in enumerate(catalog):
+                    response = ask([claim], version, backend, endpoint)
+                    (output / f'model-call-{index:02d}.txt').write_text(response, encoding='utf-8')
+                    obj = json.loads(response)
+                    if not isinstance(obj, dict) or set(obj) != {'claims'} or not isinstance(obj['claims'], list):
+                        raw = response
+                        raise ValueError('Invalid per-claim model schema')
+                    entries.extend(obj['claims'])
+                raw = json.dumps({'claims': entries}, ensure_ascii=False)
+            else:
+                raw = ask(catalog, version, backend, endpoint)
             rows, valid = audit(raw, catalog)
             status = 'validated' if valid else 'rejected'
         except (OSError, ValueError, KeyError, TypeError):
@@ -71,7 +83,7 @@ def main():
     parser.add_argument('--output', default='pm-output')
     parser.add_argument('--backend', choices=['none', 'llama', 'ollama'], default='none')
     parser.add_argument('--endpoint', default='http://127.0.0.1:18913')
-    parser.add_argument('--prompt', choices=['v1', 'v2'], default='v2')
+    parser.add_argument('--prompt', choices=['v1', 'v2', 'v3', 'v4'], default='v4')
     args = parser.parse_args()
     began = time.perf_counter()
     snapshot = json.loads(args.snapshot.read_text(encoding='utf-8')) if args.snapshot else collect(GitHub(args.repo))

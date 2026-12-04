@@ -31,7 +31,7 @@ def main():
     save(a.output/'collection.json', {'seconds': seconds, 'replay': bool(a.snapshot), 'api_requests': snapshot.get('api_requests')})
     def execute(backend, endpoint='http://127.0.0.1:18913'):
         for name, start, end, scope in SPRINTS:
-            for version in ('v1', 'v2'):
+            for version in ('v1', 'v2', 'v3', 'v4'):
                 meta = run(snapshot, start, end, a.output/f'{name}-{version}', scope, backend, endpoint, version)
                 print(name, version, meta['status'], flush=True)
         end = snapshot['collected_at']

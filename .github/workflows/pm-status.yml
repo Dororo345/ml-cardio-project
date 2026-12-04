@@ -42,9 +42,11 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
-          for name in ['S1-v1', 'S2-v1', 'S1-v2', 'S2-v2', 'current']:
+          for name in ['S1-v1', 'S2-v1', 'S1-v2', 'S2-v2', 'S1-v3', 'S2-v3', 'S1-v4', 'S2-v4', 'current']:
               m = json.loads((Path('pm-output') / name / 'metadata.json').read_text())
               assert m['status'] in ['validated', 'rejected'], (name, m['status'])
+              if name in ['S1-v4', 'S2-v4', 'current']:
+                  assert m['status'] == 'validated', (name, m['status'])
           PY
       - name: Publish report summary
         if: always()
