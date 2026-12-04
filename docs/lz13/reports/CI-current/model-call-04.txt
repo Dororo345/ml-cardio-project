@@ -1,0 +1,1 @@
+{"claims":[{"id":"issues_created_in_period","text":"Задач создано за период: 0."}]}

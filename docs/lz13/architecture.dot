@@ -1,0 +1,17 @@
+digraph PM {
+ graph [rankdir=TB, bgcolor="white", nodesep=0.25, ranksep=0.35];
+ node [shape=box, style="rounded,filled", fillcolor="#edf3f8", color="#64748b", fontname="DejaVu Sans", fontsize=12];
+ edge [color="#64748b",fontname="DejaVu Sans",fontsize=10];
+ api [label="GitHub REST\nIssues, events, FLOW, PR, deployments"];
+ py [label="Python\nИсторическое состояние и все числа"];
+ facts [label="facts.json → каталог\nТолько проверенные утверждения"];
+ qwen [label="Локальная Qwen, 14 вызовов\nПо одному утверждению на запрос"];
+ gate [shape=diamond,label="Каждая фраза\nпроверена?"];
+ md [label="Markdown-черновик\nИсточники и раскрытие ИИ"];
+ fallback [label="Шаблон Python\nRaw-ответ сохранён для анализа"];
+ human [label="Менеджер проекта\nСплошная проверка и утверждение",fillcolor="#f2f0e6"];
+ api -> py -> facts -> qwen -> gate;
+ gate -> md [label="да"];
+ gate -> fallback [label="нет / отказ"];
+ md -> human; fallback -> human;
+}

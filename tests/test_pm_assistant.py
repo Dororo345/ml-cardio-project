@@ -213,3 +213,16 @@ def test_historical_deployment_status_not_current_success():
     m = build(s, '2026-11-07T13:00:00Z', '2026-11-07T14:00:00Z')['metrics']
     assert m['deployments_created_repository'] == 1
     assert m['deployments_success_at_end'] == 0
+
+
+def test_v4_each_call_persisted_and_complete(tmp_path, monkeypatch):
+    calls = []
+    def one(catalog, version, backend, endpoint):
+        assert version == 'v4' and len(catalog) == 1
+        calls.append(catalog[0]['id'])
+        return json.dumps({'claims': [{'id': catalog[0]['id'], 'text': catalog[0]['options'][1]}]})
+    monkeypatch.setattr('pm_assistant.cli.ask', one)
+    meta = run(snapshot(), '2026-11-07T13:00:00Z', '2026-11-07T14:00:00Z', tmp_path, backend='llama')
+    assert meta['status'] == 'validated'
+    assert len(calls) == 14
+    assert len(list(tmp_path.glob('model-call-*.txt'))) == 14

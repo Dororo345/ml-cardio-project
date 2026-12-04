@@ -1,0 +1,1 @@
+{"claims":[{"id":"deployments_success_at_end","text":"Из них с последним статусом success на конец периода — 0."}]}

@@ -1,0 +1,1 @@
+{"claims":[{"id":"issues_in_progress_confirmed", "text":"Задач в работе с подтверждением FLOW: 0."}]}

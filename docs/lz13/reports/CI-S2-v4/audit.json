@@ -1,0 +1,114 @@
+[
+  {
+    "claim": "Задач в выбранном объёме — 4.",
+    "actual": "Задач в выбранном объёме: 4.",
+    "source": "facts.json#/metrics/issues_total",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Закрытых задач на конец периода — 4.",
+    "actual": "Закрытых задач на конец периода: 4.",
+    "source": "facts.json#/metrics/issues_closed_at_end",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Открытых задач на конец периода — 0.",
+    "actual": "Открытых задач на конец периода: 0.",
+    "source": "facts.json#/metrics/issues_open_at_end",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Задач закрыто за период и остаётся закрыто на его конец — 4.",
+    "actual": "Задач закрыто за период и остаётся закрыто на его конец: 4.",
+    "source": "facts.json#/metrics/issues_completed_in_period",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Задач создано за период: 0.",
+    "actual": "Задач создано за период: 0.",
+    "source": "facts.json#/metrics/issues_created_in_period",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Задач в работе с подтверждением FLOW: 0.",
+    "actual": "Задач в работе с подтверждением FLOW: 0.",
+    "source": "facts.json#/metrics/issues_in_progress_confirmed",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Задач с подтверждённым признаком блокировки: 0.",
+    "actual": "Задач с подтверждённым признаком блокировки: 0.",
+    "source": "facts.json#/metrics/issues_blocked_confirmed",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Полнота FLOW для открытых задач: да.",
+    "actual": "Полнота FLOW для открытых задач: да.",
+    "source": "facts.json#/metrics/flow_status_coverage_complete",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "PR объединено за период по репозиторию — 4.",
+    "actual": "PR объединено за период по репозиторию: 4.",
+    "source": "facts.json#/metrics/prs_merged_repository",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Открытых PR на конец периода по репозиторию — 0.",
+    "actual": "Открытых PR на конец периода по репозиторию: 0.",
+    "source": "facts.json#/metrics/prs_open_repository_at_end",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Deployment-записей создано за период: 0.",
+    "actual": "Deployment-записей создано за период: 0.",
+    "source": "facts.json#/metrics/deployments_created_repository",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Из них с последним статусом success на конец периода — 0.",
+    "actual": "Из них с последним статусом success на конец периода: 0.",
+    "source": "facts.json#/metrics/deployments_success_at_end",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Причины задержек: нет данных.",
+    "actual": "Причины задержек: нет данных.",
+    "source": "facts.json#/metrics/delay_causes",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "Прогноз сроков — нет данных.",
+    "actual": "Прогноз сроков: нет данных.",
+    "source": "facts.json#/metrics/delivery_forecast",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  }
+]

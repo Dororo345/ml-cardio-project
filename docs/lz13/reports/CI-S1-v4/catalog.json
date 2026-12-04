@@ -1,0 +1,128 @@
+[
+  {
+    "id": "issues_total",
+    "value": 4,
+    "options": [
+      "Задач в выбранном объёме: 4.",
+      "Задач в выбранном объёме — 4."
+    ],
+    "source": "facts.json#/metrics/issues_total"
+  },
+  {
+    "id": "issues_closed_at_end",
+    "value": 4,
+    "options": [
+      "Закрытых задач на конец периода: 4.",
+      "Закрытых задач на конец периода — 4."
+    ],
+    "source": "facts.json#/metrics/issues_closed_at_end"
+  },
+  {
+    "id": "issues_open_at_end",
+    "value": 0,
+    "options": [
+      "Открытых задач на конец периода: 0.",
+      "Открытых задач на конец периода — 0."
+    ],
+    "source": "facts.json#/metrics/issues_open_at_end"
+  },
+  {
+    "id": "issues_completed_in_period",
+    "value": 4,
+    "options": [
+      "Задач закрыто за период и остаётся закрыто на его конец: 4.",
+      "Задач закрыто за период и остаётся закрыто на его конец — 4."
+    ],
+    "source": "facts.json#/metrics/issues_completed_in_period"
+  },
+  {
+    "id": "issues_created_in_period",
+    "value": 0,
+    "options": [
+      "Задач создано за период: 0.",
+      "Задач создано за период — 0."
+    ],
+    "source": "facts.json#/metrics/issues_created_in_period"
+  },
+  {
+    "id": "issues_in_progress_confirmed",
+    "value": 0,
+    "options": [
+      "Задач в работе с подтверждением FLOW: 0.",
+      "Задач в работе с подтверждением FLOW — 0."
+    ],
+    "source": "facts.json#/metrics/issues_in_progress_confirmed"
+  },
+  {
+    "id": "issues_blocked_confirmed",
+    "value": 0,
+    "options": [
+      "Задач с подтверждённым признаком блокировки: 0.",
+      "Задач с подтверждённым признаком блокировки — 0."
+    ],
+    "source": "facts.json#/metrics/issues_blocked_confirmed"
+  },
+  {
+    "id": "flow_status_coverage_complete",
+    "value": true,
+    "options": [
+      "Полнота FLOW для открытых задач: да.",
+      "Полнота FLOW для открытых задач — да."
+    ],
+    "source": "facts.json#/metrics/flow_status_coverage_complete"
+  },
+  {
+    "id": "prs_merged_repository",
+    "value": 4,
+    "options": [
+      "PR объединено за период по репозиторию: 4.",
+      "PR объединено за период по репозиторию — 4."
+    ],
+    "source": "facts.json#/metrics/prs_merged_repository"
+  },
+  {
+    "id": "prs_open_repository_at_end",
+    "value": 0,
+    "options": [
+      "Открытых PR на конец периода по репозиторию: 0.",
+      "Открытых PR на конец периода по репозиторию — 0."
+    ],
+    "source": "facts.json#/metrics/prs_open_repository_at_end"
+  },
+  {
+    "id": "deployments_created_repository",
+    "value": 0,
+    "options": [
+      "Deployment-записей создано за период: 0.",
+      "Deployment-записей создано за период — 0."
+    ],
+    "source": "facts.json#/metrics/deployments_created_repository"
+  },
+  {
+    "id": "deployments_success_at_end",
+    "value": 0,
+    "options": [
+      "Из них с последним статусом success на конец периода: 0.",
+      "Из них с последним статусом success на конец периода — 0."
+    ],
+    "source": "facts.json#/metrics/deployments_success_at_end"
+  },
+  {
+    "id": "delay_causes",
+    "value": null,
+    "options": [
+      "Причины задержек: нет данных.",
+      "Причины задержек — нет данных."
+    ],
+    "source": "facts.json#/metrics/delay_causes"
+  },
+  {
+    "id": "delivery_forecast",
+    "value": null,
+    "options": [
+      "Прогноз сроков: нет данных.",
+      "Прогноз сроков — нет данных."
+    ],
+    "source": "facts.json#/metrics/delivery_forecast"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "version": "v1",
+    "emitted": 28,
+    "required": 28,
+    "semantic_errors": 1,
+    "stylistic_errors": 1,
+    "semantic_error_rate": 0.03571428571428571,
+    "coverage": 1.0,
+    "omissions": 0,
+    "extra_fields": 14,
+    "human_review": null
+  },
+  {
+    "version": "v2",
+    "emitted": 2,
+    "required": 28,
+    "semantic_errors": 0,
+    "stylistic_errors": 0,
+    "semantic_error_rate": 0.0,
+    "coverage": 0.07142857142857142,
+    "omissions": 26,
+    "extra_fields": 2,
+    "human_review": null
+  },
+  {
+    "version": "v3",
+    "emitted": 2,
+    "required": 28,
+    "semantic_errors": 0,
+    "stylistic_errors": 0,
+    "semantic_error_rate": 0.0,
+    "coverage": 0.07142857142857142,
+    "omissions": 26,
+    "extra_fields": 0,
+    "human_review": null
+  },
+  {
+    "version": "v4",
+    "emitted": 28,
+    "required": 28,
+    "semantic_errors": 0,
+    "stylistic_errors": 0,
+    "semantic_error_rate": 0.0,
+    "coverage": 1.0,
+    "omissions": 0,
+    "extra_fields": 0,
+    "human_review": null
+  }
+]

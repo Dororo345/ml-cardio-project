@@ -1,0 +1,1 @@
+{"claims":[{"id":"prs_merged_repository", "text":"PR объединено за период по репозиторию — 0."}]}
