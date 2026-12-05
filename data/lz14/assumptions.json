@@ -1,0 +1,16 @@
+{
+  "status": "ДОПУЩЕНИЯ, не фактические результаты ЛЗ3",
+  "planned_date": "2026-12-12",
+  "delayed_date": "2027-01-09",
+  "required_hours": 160,
+  "available_hours": 120,
+  "gap_hours": 40,
+  "annual_effect_kzt": 1200000,
+  "cod_per_month_kzt": 100000,
+  "rate_per_hour_kzt": 5000,
+  "extra_paid_hours": 50,
+  "efficiency": 0.8,
+  "deferred_pdf_hours": 16,
+  "deferred_fastapi_hours": 24,
+  "decision_by": "2026-12-09"
+}
