@@ -1,0 +1,6 @@
+{
+  "protocol_test": "passed",
+  "transport": "mocked",
+  "real_ollama_execution": false,
+  "note": "This does not validate a Windows installation or model quality."
+}

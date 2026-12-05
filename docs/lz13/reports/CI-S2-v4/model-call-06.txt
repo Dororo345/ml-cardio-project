@@ -1,0 +1,1 @@
+{"claims":[{"id":"issues_blocked_confirmed", "text":"Задач с подтверждённым признаком блокировки: 0."}]}

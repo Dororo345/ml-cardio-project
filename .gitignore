@@ -1,0 +1,9 @@
+
+# PM assistant local runtimes and transient output
+__pycache__/
+pm-output/
+pm-runtime/
+.pm-model/
+
+node_modules/
+.pytest_cache/

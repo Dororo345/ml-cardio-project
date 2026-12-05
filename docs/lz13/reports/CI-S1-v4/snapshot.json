@@ -1,0 +1,1424 @@
+{
+  "repository": "Dororo345/ml-cardio-project",
+  "collected_at": "2026-12-04T15:16:23.418710+00:00",
+  "issues": [
+    {
+      "number": 50,
+      "created_at": "2026-11-24T10:56:46Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/50",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 49,
+      "created_at": "2026-11-20T14:00:49Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/49",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 48,
+      "created_at": "2026-11-20T14:00:47Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/48",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 47,
+      "created_at": "2026-11-20T14:00:46Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/47",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 46,
+      "created_at": "2026-11-20T14:00:44Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/46",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 40,
+      "created_at": "2026-11-16T11:51:46Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/40",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 37,
+      "created_at": "2026-11-14T13:55:08Z",
+      "closed_at": "2026-11-15T07:04:55Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/37",
+      "labels": [],
+      "events": [
+        {
+          "id": 36175941729,
+          "event": "closed",
+          "created_at": "2026-11-15T07:04:55Z",
+          "label": null
+        }
+      ],
+      "flow": []
+    },
+    {
+      "number": 36,
+      "created_at": "2026-11-14T13:55:01Z",
+      "closed_at": "2026-11-15T07:04:49Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/36",
+      "labels": [],
+      "events": [
+        {
+          "id": 36175937709,
+          "event": "closed",
+          "created_at": "2026-11-15T07:04:49Z",
+          "label": null
+        }
+      ],
+      "flow": []
+    },
+    {
+      "number": 35,
+      "created_at": "2026-11-14T13:54:50Z",
+      "closed_at": "2026-11-15T07:04:42Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/35",
+      "labels": [],
+      "events": [
+        {
+          "id": 36175933356,
+          "event": "closed",
+          "created_at": "2026-11-15T07:04:42Z",
+          "label": null
+        }
+      ],
+      "flow": []
+    },
+    {
+      "number": 34,
+      "created_at": "2026-11-14T13:54:43Z",
+      "closed_at": "2026-11-15T07:04:35Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/34",
+      "labels": [],
+      "events": [
+        {
+          "id": 36175928821,
+          "event": "closed",
+          "created_at": "2026-11-15T07:04:35Z",
+          "label": null
+        }
+      ],
+      "flow": []
+    },
+    {
+      "number": 33,
+      "created_at": "2026-11-14T13:54:36Z",
+      "closed_at": "2026-11-15T07:04:28Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/33",
+      "labels": [],
+      "events": [
+        {
+          "id": 36175924652,
+          "event": "closed",
+          "created_at": "2026-11-15T07:04:28Z",
+          "label": null
+        }
+      ],
+      "flow": []
+    },
+    {
+      "number": 21,
+      "created_at": "2026-11-07T12:33:27Z",
+      "closed_at": "2026-11-07T13:40:08Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/21",
+      "labels": [],
+      "events": [
+        {
+          "id": 35435456774,
+          "event": "closed",
+          "created_at": "2026-11-07T13:40:08Z",
+          "label": null
+        }
+      ],
+      "flow": [
+        {
+          "id": 6707642139,
+          "created_at": "2026-11-07T13:37:17Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/21#issuecomment-6707642139",
+          "body": "FLOW: Ready"
+        },
+        {
+          "id": 6707643050,
+          "created_at": "2026-11-07T13:37:22Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/21#issuecomment-6707643050",
+          "body": "FLOW: In Progress"
+        },
+        {
+          "id": 6707658542,
+          "created_at": "2026-11-07T13:38:56Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/21#issuecomment-6707658542",
+          "body": "FLOW: Waiting Review"
+        },
+        {
+          "id": 6707661976,
+          "created_at": "2026-11-07T13:39:17Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/21#issuecomment-6707661976",
+          "body": "FLOW: Review"
+        },
+        {
+          "id": 6707663621,
+          "created_at": "2026-11-07T13:39:27Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/21#issuecomment-6707663621",
+          "body": "FLOW: Testing"
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "created_at": "2026-11-07T12:33:25Z",
+      "closed_at": "2026-11-07T13:37:10Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/20",
+      "labels": [],
+      "events": [
+        {
+          "id": 35435341023,
+          "event": "closed",
+          "created_at": "2026-11-07T13:37:10Z",
+          "label": null
+        }
+      ],
+      "flow": [
+        {
+          "id": 6707615524,
+          "created_at": "2026-11-07T13:34:39Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/20#issuecomment-6707615524",
+          "body": "FLOW: Ready"
+        },
+        {
+          "id": 6707616388,
+          "created_at": "2026-11-07T13:34:44Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/20#issuecomment-6707616388",
+          "body": "FLOW: In Progress"
+        },
+        {
+          "id": 6707627128,
+          "created_at": "2026-11-07T13:35:48Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/20#issuecomment-6707627128",
+          "body": "FLOW: Waiting Review"
+        },
+        {
+          "id": 6707631071,
+          "created_at": "2026-11-07T13:36:11Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/20#issuecomment-6707631071",
+          "body": "FLOW: Review"
+        },
+        {
+          "id": 6707632892,
+          "created_at": "2026-11-07T13:36:21Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/20#issuecomment-6707632892",
+          "body": "FLOW: Testing"
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "created_at": "2026-11-07T12:33:22Z",
+      "closed_at": "2026-11-07T13:34:34Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/19",
+      "labels": [],
+      "events": [
+        {
+          "id": 35435241726,
+          "event": "closed",
+          "created_at": "2026-11-07T13:34:34Z",
+          "label": null
+        }
+      ],
+      "flow": [
+        {
+          "id": 6707586180,
+          "created_at": "2026-11-07T13:31:43Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/19#issuecomment-6707586180",
+          "body": "FLOW: Ready"
+        },
+        {
+          "id": 6707587083,
+          "created_at": "2026-11-07T13:31:49Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/19#issuecomment-6707587083",
+          "body": "FLOW: In Progress"
+        },
+        {
+          "id": 6707599288,
+          "created_at": "2026-11-07T13:33:02Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/19#issuecomment-6707599288",
+          "body": "FLOW: Waiting Review"
+        },
+        {
+          "id": 6707602167,
+          "created_at": "2026-11-07T13:33:20Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/19#issuecomment-6707602167",
+          "body": "FLOW: Review"
+        },
+        {
+          "id": 6707603940,
+          "created_at": "2026-11-07T13:33:30Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/19#issuecomment-6707603940",
+          "body": "FLOW: Testing"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "created_at": "2026-11-07T12:33:20Z",
+      "closed_at": "2026-11-07T13:31:38Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/18",
+      "labels": [],
+      "events": [
+        {
+          "id": 35435130479,
+          "event": "closed",
+          "created_at": "2026-11-07T13:31:38Z",
+          "label": null
+        }
+      ],
+      "flow": [
+        {
+          "id": 6707561473,
+          "created_at": "2026-11-07T13:29:17Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/18#issuecomment-6707561473",
+          "body": "FLOW: Ready"
+        },
+        {
+          "id": 6707562446,
+          "created_at": "2026-11-07T13:29:22Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/18#issuecomment-6707562446",
+          "body": "FLOW: In Progress"
+        },
+        {
+          "id": 6707569510,
+          "created_at": "2026-11-07T13:30:04Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/18#issuecomment-6707569510",
+          "body": "FLOW: Waiting Review"
+        },
+        {
+          "id": 6707572814,
+          "created_at": "2026-11-07T13:30:23Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/18#issuecomment-6707572814",
+          "body": "FLOW: Review"
+        },
+        {
+          "id": 6707574598,
+          "created_at": "2026-11-07T13:30:34Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/18#issuecomment-6707574598",
+          "body": "FLOW: Testing"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "created_at": "2026-11-07T12:33:18Z",
+      "closed_at": "2026-11-07T13:27:34Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/17",
+      "labels": [],
+      "events": [
+        {
+          "id": 35434952781,
+          "event": "closed",
+          "created_at": "2026-11-07T13:27:34Z",
+          "label": null
+        }
+      ],
+      "flow": [
+        {
+          "id": 6707515035,
+          "created_at": "2026-11-07T13:24:49Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/17#issuecomment-6707515035",
+          "body": "FLOW: Ready"
+        },
+        {
+          "id": 6707515858,
+          "created_at": "2026-11-07T13:24:54Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/17#issuecomment-6707515858",
+          "body": "FLOW: In Progress"
+        },
+        {
+          "id": 6707532226,
+          "created_at": "2026-11-07T13:26:32Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/17#issuecomment-6707532226",
+          "body": "FLOW: Waiting Review"
+        },
+        {
+          "id": 6707535201,
+          "created_at": "2026-11-07T13:26:49Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/17#issuecomment-6707535201",
+          "body": "FLOW: Review"
+        },
+        {
+          "id": 6707536908,
+          "created_at": "2026-11-07T13:27:00Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/17#issuecomment-6707536908",
+          "body": "FLOW: Testing"
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "created_at": "2026-11-07T12:33:16Z",
+      "closed_at": "2026-11-07T13:26:02Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/16",
+      "labels": [],
+      "events": [
+        {
+          "id": 35434890174,
+          "event": "closed",
+          "created_at": "2026-11-07T13:26:02Z",
+          "label": null
+        }
+      ],
+      "flow": [
+        {
+          "id": 6707491953,
+          "created_at": "2026-11-07T13:22:32Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/16#issuecomment-6707491953",
+          "body": "FLOW: Ready"
+        },
+        {
+          "id": 6707492773,
+          "created_at": "2026-11-07T13:22:37Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/16#issuecomment-6707492773",
+          "body": "FLOW: In Progress"
+        },
+        {
+          "id": 6707511766,
+          "created_at": "2026-11-07T13:24:29Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/16#issuecomment-6707511766",
+          "body": "FLOW: Waiting Review"
+        },
+        {
+          "id": 6707516885,
+          "created_at": "2026-11-07T13:25:00Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/16#issuecomment-6707516885",
+          "body": "FLOW: Review"
+        },
+        {
+          "id": 6707520207,
+          "created_at": "2026-11-07T13:25:20Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/16#issuecomment-6707520207",
+          "body": "FLOW: Testing"
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "created_at": "2026-11-07T12:33:14Z",
+      "closed_at": "2026-11-07T13:23:55Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/15",
+      "labels": [],
+      "events": [
+        {
+          "id": 35434805463,
+          "event": "closed",
+          "created_at": "2026-11-07T13:23:55Z",
+          "label": null
+        }
+      ],
+      "flow": [
+        {
+          "id": 6707459190,
+          "created_at": "2026-11-07T13:19:15Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/15#issuecomment-6707459190",
+          "body": "FLOW: Ready"
+        },
+        {
+          "id": 6707459991,
+          "created_at": "2026-11-07T13:19:20Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/15#issuecomment-6707459991",
+          "body": "FLOW: In Progress"
+        },
+        {
+          "id": 6707491098,
+          "created_at": "2026-11-07T13:22:27Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/15#issuecomment-6707491098",
+          "body": "FLOW: Waiting Review"
+        },
+        {
+          "id": 6707496417,
+          "created_at": "2026-11-07T13:22:58Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/15#issuecomment-6707496417",
+          "body": "FLOW: Review"
+        },
+        {
+          "id": 6707500054,
+          "created_at": "2026-11-07T13:23:20Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/15#issuecomment-6707500054",
+          "body": "FLOW: Testing"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "created_at": "2026-11-07T12:33:12Z",
+      "closed_at": "2026-11-07T13:21:43Z",
+      "state": "closed",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/14",
+      "labels": [],
+      "events": [
+        {
+          "id": 35434700938,
+          "event": "closed",
+          "created_at": "2026-11-07T13:21:43Z",
+          "label": null
+        }
+      ],
+      "flow": [
+        {
+          "id": 6707444731,
+          "created_at": "2026-11-07T13:17:47Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/14#issuecomment-6707444731",
+          "body": "FLOW: Ready"
+        },
+        {
+          "id": 6707446894,
+          "created_at": "2026-11-07T13:18:00Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/14#issuecomment-6707446894",
+          "body": "FLOW: In Progress"
+        },
+        {
+          "id": 6707468893,
+          "created_at": "2026-11-07T13:20:15Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/14#issuecomment-6707468893",
+          "body": "FLOW: Waiting Review"
+        },
+        {
+          "id": 6707474042,
+          "created_at": "2026-11-07T13:20:45Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/14#issuecomment-6707474042",
+          "body": "FLOW: Review"
+        },
+        {
+          "id": 6707478347,
+          "created_at": "2026-11-07T13:21:11Z",
+          "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/14#issuecomment-6707478347",
+          "body": "FLOW: Testing"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "created_at": "2026-09-22T13:54:28Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/12",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 11,
+      "created_at": "2026-09-22T13:54:08Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/11",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 10,
+      "created_at": "2026-09-22T13:53:45Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/10",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 9,
+      "created_at": "2026-09-22T13:53:36Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/9",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 8,
+      "created_at": "2026-09-22T13:53:19Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/8",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 7,
+      "created_at": "2026-09-22T13:53:09Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/7",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 6,
+      "created_at": "2026-09-22T13:52:46Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/6",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 5,
+      "created_at": "2026-09-22T13:52:36Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/5",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 4,
+      "created_at": "2026-09-22T13:52:21Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/4",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 3,
+      "created_at": "2026-09-22T13:49:53Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/3",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 2,
+      "created_at": "2026-09-22T13:49:31Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/2",
+      "labels": [],
+      "events": [],
+      "flow": []
+    },
+    {
+      "number": 1,
+      "created_at": "2026-09-22T13:49:24Z",
+      "closed_at": null,
+      "state": "open",
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/issues/1",
+      "labels": [],
+      "events": [],
+      "flow": []
+    }
+  ],
+  "pulls": [
+    {
+      "number": 51,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/51",
+      "created_at": "2026-12-04T15:13:38Z",
+      "closed_at": null,
+      "merged_at": null
+    },
+    {
+      "number": 45,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/45",
+      "created_at": "2026-11-20T14:00:03Z",
+      "closed_at": null,
+      "merged_at": null
+    },
+    {
+      "number": 44,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/44",
+      "created_at": "2026-11-16T12:36:29Z",
+      "closed_at": null,
+      "merged_at": null
+    },
+    {
+      "number": 43,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/43",
+      "created_at": "2026-11-16T12:30:10Z",
+      "closed_at": "2026-11-16T12:36:51Z",
+      "merged_at": null
+    },
+    {
+      "number": 42,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/42",
+      "created_at": "2026-11-16T12:15:26Z",
+      "closed_at": "2026-11-16T12:17:41Z",
+      "merged_at": "2026-11-16T12:17:41Z"
+    },
+    {
+      "number": 41,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/41",
+      "created_at": "2026-11-16T12:07:59Z",
+      "closed_at": "2026-11-16T12:09:47Z",
+      "merged_at": "2026-11-16T12:09:46Z"
+    },
+    {
+      "number": 39,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/39",
+      "created_at": "2026-11-16T11:43:50Z",
+      "closed_at": "2026-11-16T11:46:34Z",
+      "merged_at": "2026-11-16T11:46:34Z"
+    },
+    {
+      "number": 38,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/38",
+      "created_at": "2026-11-14T13:58:07Z",
+      "closed_at": "2026-11-14T14:18:40Z",
+      "merged_at": "2026-11-14T14:18:40Z"
+    },
+    {
+      "number": 32,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/32",
+      "created_at": "2026-11-10T12:25:59Z",
+      "closed_at": "2026-11-10T12:27:32Z",
+      "merged_at": "2026-11-10T12:27:32Z"
+    },
+    {
+      "number": 31,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/31",
+      "created_at": "2026-11-08T13:19:28Z",
+      "closed_at": "2026-11-08T13:20:27Z",
+      "merged_at": "2026-11-08T13:20:27Z"
+    },
+    {
+      "number": 30,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/30",
+      "created_at": "2026-11-07T13:38:51Z",
+      "closed_at": "2026-11-07T13:39:57Z",
+      "merged_at": "2026-11-07T13:39:57Z"
+    },
+    {
+      "number": 29,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/29",
+      "created_at": "2026-11-07T13:35:42Z",
+      "closed_at": "2026-11-07T13:36:59Z",
+      "merged_at": "2026-11-07T13:36:59Z"
+    },
+    {
+      "number": 28,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/28",
+      "created_at": "2026-11-07T13:32:57Z",
+      "closed_at": "2026-11-07T13:34:23Z",
+      "merged_at": "2026-11-07T13:34:23Z"
+    },
+    {
+      "number": 27,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/27",
+      "created_at": "2026-11-07T13:29:58Z",
+      "closed_at": "2026-11-07T13:31:27Z",
+      "merged_at": "2026-11-07T13:31:27Z"
+    },
+    {
+      "number": 26,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/26",
+      "created_at": "2026-11-07T13:26:28Z",
+      "closed_at": "2026-11-07T13:27:22Z",
+      "merged_at": "2026-11-07T13:27:22Z"
+    },
+    {
+      "number": 25,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/25",
+      "created_at": "2026-11-07T13:24:23Z",
+      "closed_at": "2026-11-07T13:25:51Z",
+      "merged_at": "2026-11-07T13:25:51Z"
+    },
+    {
+      "number": 24,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/24",
+      "created_at": "2026-11-07T13:22:21Z",
+      "closed_at": "2026-11-07T13:23:45Z",
+      "merged_at": "2026-11-07T13:23:45Z"
+    },
+    {
+      "number": 23,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/23",
+      "created_at": "2026-11-07T13:20:09Z",
+      "closed_at": "2026-11-07T13:21:31Z",
+      "merged_at": "2026-11-07T13:21:31Z"
+    },
+    {
+      "number": 22,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/22",
+      "created_at": "2026-11-07T12:39:26Z",
+      "closed_at": "2026-11-07T12:43:19Z",
+      "merged_at": "2026-11-07T12:43:19Z"
+    },
+    {
+      "number": 13,
+      "html_url": "https://github.com/Dororo345/ml-cardio-project/pull/13",
+      "created_at": "2026-11-07T11:33:12Z",
+      "closed_at": "2026-11-07T11:35:24Z",
+      "merged_at": "2026-11-07T11:35:24Z"
+    }
+  ],
+  "deployments": [
+    {
+      "id": 8289377729,
+      "created_at": "2026-12-04T15:14:40Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/8289377729",
+      "statuses": [
+        {
+          "id": 23956324977,
+          "state": "success",
+          "created_at": "2026-12-04T15:15:36Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/8289377729/statuses/23956324977"
+        },
+        {
+          "id": 23956249705,
+          "state": "in_progress",
+          "created_at": "2026-12-04T15:14:44Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/8289377729/statuses/23956249705"
+        }
+      ]
+    },
+    {
+      "id": 8025822950,
+      "created_at": "2026-11-24T11:00:18Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/8025822950",
+      "statuses": [
+        {
+          "id": 23019331354,
+          "state": "success",
+          "created_at": "2026-11-24T11:01:12Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/8025822950/statuses/23019331354"
+        },
+        {
+          "id": 23019262419,
+          "state": "in_progress",
+          "created_at": "2026-11-24T11:00:22Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/8025822950/statuses/23019262419"
+        }
+      ]
+    },
+    {
+      "id": 7943800650,
+      "created_at": "2026-11-20T14:14:42Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7943800650",
+      "statuses": [
+        {
+          "id": 22725877254,
+          "state": "success",
+          "created_at": "2026-11-20T14:15:45Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7943800650/statuses/22725877254"
+        },
+        {
+          "id": 22725806711,
+          "state": "in_progress",
+          "created_at": "2026-11-20T14:14:47Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7943800650/statuses/22725806711"
+        }
+      ]
+    },
+    {
+      "id": 7943661082,
+      "created_at": "2026-11-20T14:08:22Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7943661082",
+      "statuses": [
+        {
+          "id": 22725438666,
+          "state": "success",
+          "created_at": "2026-11-20T14:09:33Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7943661082/statuses/22725438666"
+        },
+        {
+          "id": 22725359877,
+          "state": "in_progress",
+          "created_at": "2026-11-20T14:08:27Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7943661082/statuses/22725359877"
+        }
+      ]
+    },
+    {
+      "id": 7943502381,
+      "created_at": "2026-11-20T14:01:11Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7943502381",
+      "statuses": [
+        {
+          "id": 22724916611,
+          "state": "success",
+          "created_at": "2026-11-20T14:02:11Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7943502381/statuses/22724916611"
+        },
+        {
+          "id": 22724848296,
+          "state": "in_progress",
+          "created_at": "2026-11-20T14:01:15Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7943502381/statuses/22724848296"
+        }
+      ]
+    },
+    {
+      "id": 7824470259,
+      "created_at": "2026-11-16T12:51:06Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824470259",
+      "statuses": [
+        {
+          "id": 22313638427,
+          "state": "success",
+          "created_at": "2026-11-16T12:52:05Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824470259/statuses/22313638427"
+        },
+        {
+          "id": 22313575885,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:51:11Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824470259/statuses/22313575885"
+        }
+      ]
+    },
+    {
+      "id": 7824467680,
+      "created_at": "2026-11-16T12:50:59Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824467680",
+      "statuses": [
+        {
+          "id": 22313635378,
+          "state": "success",
+          "created_at": "2026-11-16T12:52:03Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824467680/statuses/22313635378"
+        },
+        {
+          "id": 22313568339,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:51:04Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824467680/statuses/22313568339"
+        }
+      ]
+    },
+    {
+      "id": 7824229133,
+      "created_at": "2026-11-16T12:39:58Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824229133",
+      "statuses": [
+        {
+          "id": 22312869445,
+          "state": "success",
+          "created_at": "2026-11-16T12:40:58Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824229133/statuses/22312869445"
+        },
+        {
+          "id": 22312804673,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:40:02Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824229133/statuses/22312804673"
+        }
+      ]
+    },
+    {
+      "id": 7824226216,
+      "created_at": "2026-11-16T12:39:50Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824226216",
+      "statuses": [
+        {
+          "id": 22312864784,
+          "state": "success",
+          "created_at": "2026-11-16T12:40:54Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824226216/statuses/22312864784"
+        },
+        {
+          "id": 22312797047,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:39:55Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824226216/statuses/22312797047"
+        }
+      ]
+    },
+    {
+      "id": 7824171870,
+      "created_at": "2026-11-16T12:37:17Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824171870",
+      "statuses": [
+        {
+          "id": 22312676066,
+          "state": "success",
+          "created_at": "2026-11-16T12:38:09Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824171870/statuses/22312676066"
+        },
+        {
+          "id": 22312621214,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:37:21Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824171870/statuses/22312621214"
+        }
+      ]
+    },
+    {
+      "id": 7824160979,
+      "created_at": "2026-11-16T12:36:47Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824160979",
+      "statuses": [
+        {
+          "id": 22312653776,
+          "state": "success",
+          "created_at": "2026-11-16T12:37:50Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824160979/statuses/22312653776"
+        },
+        {
+          "id": 22312587283,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:36:52Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824160979/statuses/22312587283"
+        }
+      ]
+    },
+    {
+      "id": 7824118285,
+      "created_at": "2026-11-16T12:34:52Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824118285",
+      "statuses": [
+        {
+          "id": 22312503181,
+          "state": "success",
+          "created_at": "2026-11-16T12:35:43Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824118285/statuses/22312503181"
+        },
+        {
+          "id": 22312447641,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:34:56Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824118285/statuses/22312447641"
+        }
+      ]
+    },
+    {
+      "id": 7824115433,
+      "created_at": "2026-11-16T12:34:43Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824115433",
+      "statuses": [
+        {
+          "id": 22312510300,
+          "state": "success",
+          "created_at": "2026-11-16T12:35:49Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824115433/statuses/22312510300"
+        },
+        {
+          "id": 22312437114,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:34:48Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7824115433/statuses/22312437114"
+        }
+      ]
+    },
+    {
+      "id": 7823758352,
+      "created_at": "2026-11-16T12:18:34Z",
+      "environment": "lz10-ci-staging",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823758352",
+      "statuses": [
+        {
+          "id": 22311376531,
+          "state": "success",
+          "created_at": "2026-11-16T12:19:34Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823758352/statuses/22311376531"
+        },
+        {
+          "id": 22311310796,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:18:38Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823758352/statuses/22311310796"
+        }
+      ]
+    },
+    {
+      "id": 7823714318,
+      "created_at": "2026-11-16T12:16:34Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823714318",
+      "statuses": [
+        {
+          "id": 22311235379,
+          "state": "success",
+          "created_at": "2026-11-16T12:17:31Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823714318/statuses/22311235379"
+        },
+        {
+          "id": 22311173070,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:16:38Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823714318/statuses/22311173070"
+        }
+      ]
+    },
+    {
+      "id": 7823701624,
+      "created_at": "2026-11-16T12:16:00Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823701624",
+      "statuses": [
+        {
+          "id": 22311197811,
+          "state": "success",
+          "created_at": "2026-11-16T12:16:59Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823701624/statuses/22311197811"
+        },
+        {
+          "id": 22311135316,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:16:05Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823701624/statuses/22311135316"
+        }
+      ]
+    },
+    {
+      "id": 7823700184,
+      "created_at": "2026-11-16T12:15:57Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823700184",
+      "statuses": [
+        {
+          "id": 22311225254,
+          "state": "success",
+          "created_at": "2026-11-16T12:17:23Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823700184/statuses/22311225254"
+        },
+        {
+          "id": 22311131292,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:16:01Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823700184/statuses/22311131292"
+        }
+      ]
+    },
+    {
+      "id": 7823586883,
+      "created_at": "2026-11-16T12:10:49Z",
+      "environment": "lz10-ci-staging",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823586883",
+      "statuses": [
+        {
+          "id": 22310843712,
+          "state": "success",
+          "created_at": "2026-11-16T12:11:49Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823586883/statuses/22310843712"
+        },
+        {
+          "id": 22310780207,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:10:53Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823586883/statuses/22310780207"
+        }
+      ]
+    },
+    {
+      "id": 7823550010,
+      "created_at": "2026-11-16T12:09:02Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823550010",
+      "statuses": [
+        {
+          "id": 22310712236,
+          "state": "success",
+          "created_at": "2026-11-16T12:09:52Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823550010/statuses/22310712236"
+        },
+        {
+          "id": 22310662284,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:09:06Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823550010/statuses/22310662284"
+        }
+      ]
+    },
+    {
+      "id": 7823539748,
+      "created_at": "2026-11-16T12:08:33Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823539748",
+      "statuses": [
+        {
+          "id": 22310690812,
+          "state": "success",
+          "created_at": "2026-11-16T12:09:32Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823539748/statuses/22310690812"
+        },
+        {
+          "id": 22310630899,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:08:37Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823539748/statuses/22310630899"
+        }
+      ]
+    },
+    {
+      "id": 7823533948,
+      "created_at": "2026-11-16T12:08:15Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823533948",
+      "statuses": [
+        {
+          "id": 22310677140,
+          "state": "success",
+          "created_at": "2026-11-16T12:09:20Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823533948/statuses/22310677140"
+        },
+        {
+          "id": 22310611388,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:08:19Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823533948/statuses/22310611388"
+        }
+      ]
+    },
+    {
+      "id": 7823532790,
+      "created_at": "2026-11-16T12:08:12Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823532790",
+      "statuses": [
+        {
+          "id": 22310664981,
+          "state": "success",
+          "created_at": "2026-11-16T12:09:09Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823532790/statuses/22310664981"
+        },
+        {
+          "id": 22310607647,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:08:16Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823532790/statuses/22310607647"
+        }
+      ]
+    },
+    {
+      "id": 7823531542,
+      "created_at": "2026-11-16T12:08:08Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823531542",
+      "statuses": [
+        {
+          "id": 22310666252,
+          "state": "success",
+          "created_at": "2026-11-16T12:09:10Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823531542/statuses/22310666252"
+        },
+        {
+          "id": 22310604918,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:08:13Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823531542/statuses/22310604918"
+        }
+      ]
+    },
+    {
+      "id": 7823498333,
+      "created_at": "2026-11-16T12:06:37Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823498333",
+      "statuses": [
+        {
+          "id": 22310570737,
+          "state": "success",
+          "created_at": "2026-11-16T12:07:43Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823498333/statuses/22310570737"
+        },
+        {
+          "id": 22310500779,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:06:41Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823498333/statuses/22310500779"
+        }
+      ]
+    },
+    {
+      "id": 7823492221,
+      "created_at": "2026-11-16T12:06:18Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823492221",
+      "statuses": [
+        {
+          "id": 22310549366,
+          "state": "success",
+          "created_at": "2026-11-16T12:07:25Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823492221/statuses/22310549366"
+        },
+        {
+          "id": 22310480344,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:06:22Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823492221/statuses/22310480344"
+        }
+      ]
+    },
+    {
+      "id": 7823490804,
+      "created_at": "2026-11-16T12:06:14Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823490804",
+      "statuses": [
+        {
+          "id": 22310541021,
+          "state": "success",
+          "created_at": "2026-11-16T12:07:18Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823490804/statuses/22310541021"
+        },
+        {
+          "id": 22310475359,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:06:18Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823490804/statuses/22310475359"
+        }
+      ]
+    },
+    {
+      "id": 7823475232,
+      "created_at": "2026-11-16T12:05:31Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823475232",
+      "statuses": [
+        {
+          "id": 22310492913,
+          "state": "success",
+          "created_at": "2026-11-16T12:06:34Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823475232/statuses/22310492913"
+        },
+        {
+          "id": 22310426917,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:05:35Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823475232/statuses/22310426917"
+        }
+      ]
+    },
+    {
+      "id": 7823432042,
+      "created_at": "2026-11-16T12:03:21Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823432042",
+      "statuses": [
+        {
+          "id": 22310351002,
+          "state": "success",
+          "created_at": "2026-11-16T12:04:22Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823432042/statuses/22310351002"
+        },
+        {
+          "id": 22310289157,
+          "state": "in_progress",
+          "created_at": "2026-11-16T12:03:24Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823432042/statuses/22310289157"
+        }
+      ]
+    },
+    {
+      "id": 7823103737,
+      "created_at": "2026-11-16T11:47:31Z",
+      "environment": "lz10-ci-staging",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823103737",
+      "statuses": [
+        {
+          "id": 22309307212,
+          "state": "success",
+          "created_at": "2026-11-16T11:48:34Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823103737/statuses/22309307212"
+        },
+        {
+          "id": 22309243147,
+          "state": "in_progress",
+          "created_at": "2026-11-16T11:47:35Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823103737/statuses/22309243147"
+        }
+      ]
+    },
+    {
+      "id": 7823049064,
+      "created_at": "2026-11-16T11:44:44Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823049064",
+      "statuses": [
+        {
+          "id": 22309122473,
+          "state": "success",
+          "created_at": "2026-11-16T11:45:45Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823049064/statuses/22309122473"
+        },
+        {
+          "id": 22309060545,
+          "state": "in_progress",
+          "created_at": "2026-11-16T11:44:49Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823049064/statuses/22309060545"
+        }
+      ]
+    },
+    {
+      "id": 7823043933,
+      "created_at": "2026-11-16T11:44:29Z",
+      "environment": "lz10-pr-validation",
+      "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823043933",
+      "statuses": [
+        {
+          "id": 22309105879,
+          "state": "success",
+          "created_at": "2026-11-16T11:45:30Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823043933/statuses/22309105879"
+        },
+        {
+          "id": 22309044257,
+          "state": "in_progress",
+          "created_at": "2026-11-16T11:44:33Z",
+          "url": "https://api.github.com/repos/Dororo345/ml-cardio-project/deployments/7823043933/statuses/22309044257"
+        }
+      ]
+    }
+  ],
+  "availability": {
+    "deployments": true
+  },
+  "warnings": [],
+  "api_requests": 96
+}

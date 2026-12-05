@@ -1,0 +1,137 @@
+{
+  "verified_report_sets": 11,
+  "results": [
+    {
+      "report": "CI-S1-v4",
+      "model_status": "validated",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "CI-S2-v4",
+      "model_status": "validated",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "CI-current",
+      "model_status": "validated",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "S1-v1",
+      "model_status": "rejected",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "S1-v2",
+      "model_status": "rejected",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "S1-v3",
+      "model_status": "rejected",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "S1-v4",
+      "model_status": "validated",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "S2-v1",
+      "model_status": "rejected",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "S2-v2",
+      "model_status": "rejected",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "S2-v3",
+      "model_status": "rejected",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    },
+    {
+      "report": "S2-v4",
+      "model_status": "validated",
+      "checks": {
+        "facts": true,
+        "catalog": true,
+        "snapshot_sha256": true,
+        "prompt_sha256": true,
+        "model_status": true,
+        "audit": true
+      }
+    }
+  ]
+}

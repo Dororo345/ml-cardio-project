@@ -1,0 +1,14 @@
+trial,phase,seconds,operator,data_kind
+1,manual,1440,hypothetical_student,synthetic_assumption
+1,generation,60,hypothetical_automation,synthetic_assumption
+1,review,300,hypothetical_reviewer,synthetic_assumption
+1,correction,60,hypothetical_student,synthetic_assumption
+2,manual,1620,hypothetical_student,synthetic_assumption
+2,generation,60,hypothetical_automation,synthetic_assumption
+2,review,360,hypothetical_reviewer,synthetic_assumption
+2,correction,90,hypothetical_student,synthetic_assumption
+3,manual,1500,hypothetical_student,synthetic_assumption
+3,generation,60,hypothetical_automation,synthetic_assumption
+3,review,300,hypothetical_reviewer,synthetic_assumption
+3,correction,30,hypothetical_student,synthetic_assumption
+0,development,21600,hypothetical_developer,synthetic_assumption

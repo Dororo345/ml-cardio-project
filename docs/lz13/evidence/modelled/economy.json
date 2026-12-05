@@ -1,0 +1,43 @@
+{
+  "data_kind": "synthetic_assumption",
+  "notice": "Учебный модельный сценарий; не реальные замеры студента и не доказанный эффект проекта.",
+  "assumption_author": "ChatGPT/Codex, по запросу пользователя",
+  "process_role": "student preparing a PM status report (hypothetical)",
+  "automated_seconds_breakdown_assumed": {
+    "collection": 10,
+    "runtime_start": 35,
+    "generation_and_gate": 15
+  },
+  "cold_download_included": false,
+  "condition": "Model weights and engine are already cached; no first-time download.",
+  "trials": [
+    {
+      "trial": "1",
+      "saving_seconds": 1020.0,
+      "saving_minutes": 17.0
+    },
+    {
+      "trial": "2",
+      "saving_seconds": 1110.0,
+      "saving_minutes": 18.5
+    },
+    {
+      "trial": "3",
+      "saving_seconds": 1110.0,
+      "saving_minutes": 18.5
+    }
+  ],
+  "result": {
+    "saving_seconds": 1080.0,
+    "trials": 3,
+    "development_seconds": 21600.0,
+    "payback_reports": 20,
+    "reason": null
+  },
+  "saving_minutes": 18.0,
+  "weekly_reports_assumed": 1,
+  "payback_weeks_assumed": 20,
+  "semester_weeks_assumed": 16,
+  "net_seconds_after_assumed_semester": -4320.0,
+  "human_measurements_performed": false
+}

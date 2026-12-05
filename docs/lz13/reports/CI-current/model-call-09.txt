@@ -1,0 +1,1 @@
+{"claims":[{"id":"prs_open_repository_at_end", "text":"Открытых PR на конец периода по репозиторию — 3."}]}

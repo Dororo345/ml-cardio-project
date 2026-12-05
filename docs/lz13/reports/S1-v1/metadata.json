@@ -1,0 +1,17 @@
+{
+  "backend": "llama",
+  "model": "Qwen2.5-0.5B-Instruct",
+  "prompt_version": "v1",
+  "status": "rejected",
+  "human_review": null,
+  "model_seconds": 18.194196594000005,
+  "generation_and_gate_seconds": 18.19638049899993,
+  "snapshot_sha256": "44615e48031d289a95db754bca5c6fff17a0249ca64c82a373c7a6410a88c084",
+  "prompt_sha256": "a5071b29b020e4e4cdfdd4025b4d894c0c9b90db4a290c3f75c01c789abbc9f2",
+  "parameters": {
+    "temperature": 0,
+    "seed": 42,
+    "max_tokens": 1800
+  },
+  "generated_at": "2026-12-04T15:12:13.241842+00:00"
+}

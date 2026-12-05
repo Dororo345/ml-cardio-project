@@ -1,0 +1,114 @@
+[
+  {
+    "claim": "Задач в выбранном объёме: 4.",
+    "actual": "Задач в выбранном объёме: 4.",
+    "source": "facts.json#/metrics/issues_total",
+    "result": "pass",
+    "error_type": null,
+    "correction": null
+  },
+  {
+    "claim": "missing delay_causes",
+    "actual": "Причины задержек: нет данных.",
+    "source": "facts.json#/metrics/delay_causes",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Причины задержек: нет данных."
+  },
+  {
+    "claim": "missing delivery_forecast",
+    "actual": "Прогноз сроков: нет данных.",
+    "source": "facts.json#/metrics/delivery_forecast",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Прогноз сроков: нет данных."
+  },
+  {
+    "claim": "missing deployments_created_repository",
+    "actual": "Deployment-записей создано за период: нет данных.",
+    "source": "facts.json#/metrics/deployments_created_repository",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Deployment-записей создано за период: нет данных."
+  },
+  {
+    "claim": "missing deployments_success_at_end",
+    "actual": "Из них с последним статусом success на конец периода: нет данных.",
+    "source": "facts.json#/metrics/deployments_success_at_end",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Из них с последним статусом success на конец периода: нет данных."
+  },
+  {
+    "claim": "missing flow_status_coverage_complete",
+    "actual": "Полнота FLOW для открытых задач: да.",
+    "source": "facts.json#/metrics/flow_status_coverage_complete",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Полнота FLOW для открытых задач: да."
+  },
+  {
+    "claim": "missing issues_blocked_confirmed",
+    "actual": "Задач с подтверждённым признаком блокировки: 0.",
+    "source": "facts.json#/metrics/issues_blocked_confirmed",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Задач с подтверждённым признаком блокировки: 0."
+  },
+  {
+    "claim": "missing issues_closed_at_end",
+    "actual": "Закрытых задач на конец периода: 4.",
+    "source": "facts.json#/metrics/issues_closed_at_end",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Закрытых задач на конец периода: 4."
+  },
+  {
+    "claim": "missing issues_completed_in_period",
+    "actual": "Задач закрыто за период и остаётся закрыто на его конец: 4.",
+    "source": "facts.json#/metrics/issues_completed_in_period",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Задач закрыто за период и остаётся закрыто на его конец: 4."
+  },
+  {
+    "claim": "missing issues_created_in_period",
+    "actual": "Задач создано за период: 0.",
+    "source": "facts.json#/metrics/issues_created_in_period",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Задач создано за период: 0."
+  },
+  {
+    "claim": "missing issues_in_progress_confirmed",
+    "actual": "Задач в работе с подтверждением FLOW: 0.",
+    "source": "facts.json#/metrics/issues_in_progress_confirmed",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Задач в работе с подтверждением FLOW: 0."
+  },
+  {
+    "claim": "missing issues_open_at_end",
+    "actual": "Открытых задач на конец периода: 0.",
+    "source": "facts.json#/metrics/issues_open_at_end",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Открытых задач на конец периода: 0."
+  },
+  {
+    "claim": "missing prs_merged_repository",
+    "actual": "PR объединено за период по репозиторию: 4.",
+    "source": "facts.json#/metrics/prs_merged_repository",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "PR объединено за период по репозиторию: 4."
+  },
+  {
+    "claim": "missing prs_open_repository_at_end",
+    "actual": "Открытых PR на конец периода по репозиторию: 0.",
+    "source": "facts.json#/metrics/prs_open_repository_at_end",
+    "result": "fail",
+    "error_type": "omission",
+    "correction": "Открытых PR на конец периода по репозиторию: 0."
+  }
+]

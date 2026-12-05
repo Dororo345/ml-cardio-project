@@ -1,0 +1,226 @@
+{
+  "repository": "Dororo345/ml-cardio-project",
+  "start": "2026-11-28T10:24:16.493937+00:00",
+  "end_exclusive": "2026-12-05T10:24:16.493937+00:00",
+  "scope": null,
+  "metrics": {
+    "issues_total": 31,
+    "issues_closed_at_end": 13,
+    "issues_open_at_end": 18,
+    "issues_completed_in_period": 0,
+    "issues_created_in_period": 0,
+    "issues_in_progress_confirmed": 0,
+    "issues_blocked_confirmed": 0,
+    "flow_status_coverage_complete": false,
+    "prs_merged_repository": 0,
+    "prs_open_repository_at_end": 3,
+    "deployments_created_repository": 3,
+    "deployments_success_at_end": 3,
+    "delay_causes": null,
+    "delivery_forecast": null
+  },
+  "completed": [],
+  "issue_states": {
+    "50": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "49": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "48": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "47": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "46": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "40": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "37": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "36": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "35": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "34": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "33": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "21": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "20": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "19": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "18": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "17": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "16": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "15": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "14": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "12": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "11": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "10": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "9": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "8": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "7": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "6": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "5": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "4": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "3": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "2": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    },
+    "1": {
+      "state": "open",
+      "blocked": false,
+      "in_progress": false
+    }
+  },
+  "merged_prs_repository": [],
+  "open_prs_repository": [
+    44,
+    45,
+    51
+  ],
+  "sources": [
+    "https://github.com/Dororo345/ml-cardio-project/issues/50",
+    "https://github.com/Dororo345/ml-cardio-project/issues/49",
+    "https://github.com/Dororo345/ml-cardio-project/issues/48",
+    "https://github.com/Dororo345/ml-cardio-project/issues/47",
+    "https://github.com/Dororo345/ml-cardio-project/issues/46",
+    "https://github.com/Dororo345/ml-cardio-project/issues/40",
+    "https://github.com/Dororo345/ml-cardio-project/issues/37",
+    "https://github.com/Dororo345/ml-cardio-project/issues/36",
+    "https://github.com/Dororo345/ml-cardio-project/issues/35",
+    "https://github.com/Dororo345/ml-cardio-project/issues/34",
+    "https://github.com/Dororo345/ml-cardio-project/issues/33",
+    "https://github.com/Dororo345/ml-cardio-project/issues/21",
+    "https://github.com/Dororo345/ml-cardio-project/issues/20",
+    "https://github.com/Dororo345/ml-cardio-project/issues/19",
+    "https://github.com/Dororo345/ml-cardio-project/issues/18",
+    "https://github.com/Dororo345/ml-cardio-project/issues/17",
+    "https://github.com/Dororo345/ml-cardio-project/issues/16",
+    "https://github.com/Dororo345/ml-cardio-project/issues/15",
+    "https://github.com/Dororo345/ml-cardio-project/issues/14",
+    "https://github.com/Dororo345/ml-cardio-project/issues/12",
+    "https://github.com/Dororo345/ml-cardio-project/issues/11",
+    "https://github.com/Dororo345/ml-cardio-project/issues/10",
+    "https://github.com/Dororo345/ml-cardio-project/issues/9",
+    "https://github.com/Dororo345/ml-cardio-project/issues/8",
+    "https://github.com/Dororo345/ml-cardio-project/issues/7",
+    "https://github.com/Dororo345/ml-cardio-project/issues/6",
+    "https://github.com/Dororo345/ml-cardio-project/issues/5",
+    "https://github.com/Dororo345/ml-cardio-project/issues/4",
+    "https://github.com/Dororo345/ml-cardio-project/issues/3",
+    "https://github.com/Dororo345/ml-cardio-project/issues/2",
+    "https://github.com/Dororo345/ml-cardio-project/issues/1"
+  ],
+  "warnings": [],
+  "limitations": [
+    "PR и deployments посчитаны по репозиторию; задачи — по выбранному scope.",
+    "Закрытие Issue не подтверждает независимый DoD/UAT.",
+    "Отсутствие blocked/FLOW не доказывает отсутствие блокеров.",
+    "Удалённые Issues и удалённые/изменённые комментарии недоступны; Projects не реконструируется."
+  ]
+}
