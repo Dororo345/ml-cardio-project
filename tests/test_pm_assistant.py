@@ -226,3 +226,37 @@ def test_v4_each_call_persisted_and_complete(tmp_path, monkeypatch):
     assert meta['status'] == 'validated'
     assert len(calls) == 14
     assert len(list(tmp_path.glob('model-call-*.txt'))) == 14
+
+
+def test_economy_empty_template_is_missing_not_zero():
+    from pm_assistant.measure import economy
+    rows = [{'trial': i, 'phase': 'manual', 'seconds': ''} for i in range(1, 4)]
+    assert economy(rows)['saving_seconds'] is None
+
+
+@pytest.mark.parametrize('duration', [-1, float('nan'), float('inf')])
+def test_economy_invalid_development_rejected(duration):
+    from pm_assistant.measure import economy
+    with pytest.raises(ValueError):
+        economy([], duration)
+
+
+def test_economy_duplicate_and_incomplete_trials_not_silently_selected():
+    from pm_assistant.measure import economy
+    rows = [{'trial': i, 'phase': k, 'seconds': v} for i in range(3)
+            for k, v in [('manual', 20), ('generation', 5), ('review', 8), ('correction', 2)]]
+    with pytest.raises(ValueError, match='Duplicate'):
+        economy(rows + [rows[0]])
+    assert economy(rows + [{'trial': 4, 'phase': 'manual', 'seconds': 1}])['saving_seconds'] is None
+    assert economy(rows + [{'trial': 0, 'phase': 'development', 'seconds': 100}])['payback_reports'] == 20
+
+
+def test_economy_cli_reads_template(tmp_path, monkeypatch, capsys):
+    from pm_assistant.measure import main
+    source = tmp_path / 'measurements.csv'
+    source.write_text('trial,phase,seconds\n1,manual,\n', encoding='utf-8')
+    target = tmp_path / 'economy.json'
+    monkeypatch.setattr('sys.argv', ['measure', '--calculate', str(source), '--result', str(target)])
+    main()
+    assert json.loads(target.read_text())['saving_seconds'] is None
+    assert json.loads(capsys.readouterr().out)['payback_reports'] is None
