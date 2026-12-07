@@ -96,14 +96,14 @@ ws.freeze_panes(1,2);ws.autofilter(0,0,len(rows),6)
 reg=book.add_worksheet("Реестр_15_ЛЗ")
 reg.set_column("A:A",7);reg.set_column("B:B",56);reg.set_column("C:C",76)
 for col,t in enumerate(["ЛЗ","Артефакты","Наличие"]):reg.write(0,col,t,h)
-statuses=["Нет подтверждённых оригиналов","Оригинал ЛЗ2 получен; ADR и кейсы","Оригинал ЛЗ3 получен; финмодель есть, actual Н/Д","Оригинал ЛЗ4 получен; Story Map, НФТ, бэклог","Оригинал ЛЗ5 получен; WBS, RACI, capacity","Нет оригинала","Оригинал ЛЗ7 получен; RAID/STRIDE/checklist","Нет оригинала","Есть в main","Есть в main","Открытый PR #45","Отдельный отчёт + обзор в PR #53","Открытый PR #51","Открытый PR #52","Открытый PR #53, устной защиты нет"]
+statuses=["Нет подтверждённых оригиналов","Оригинал ЛЗ2 получен; ADR и кейсы","Оригинал ЛЗ3 получен; финмодель есть, actual Н/Д","Оригинал ЛЗ4 получен; Story Map, НФТ, бэклог","Оригинал ЛЗ5 получен; WBS, RACI, capacity","Оригинал ЛЗ6 получен; сценарное Monte Carlo","Оригинал ЛЗ7 получен; RAID/STRIDE/checklist","Нет оригинала","Есть в main","Есть в main","Открытый PR #45","Отчёт ЛЗ12 + демонстрационный ZIP + evals","Открытый PR #51","Открытый PR #52","Открытый PR #53, устной защиты нет"]
 for i,status in enumerate(statuses,1):reg.write_number(i,0,i);reg.write(i,1,"Лабораторная №"+str(i));reg.write(i,2,status)
 
 fin = book.add_worksheet("Финансы_ЛЗ3")
 fin.set_column("A:A",35)
 fin.set_column("B:E",20)
-for c, h in enumerate(["Плановый показатель, тыс. ₸", "Год 1", "Год 2", "Год 3", "3 года"]):
-    fin.write(0,c,h,hdr)
+for c, title in enumerate(["Плановый показатель, тыс. ₸", "Год 1", "Год 2", "Год 3", "3 года"]):
+    fin.write(0,c,title,h)
 for i,values in enumerate([
     ["Затраты",1500,500,500,2500],
     ["Экономический эффект",0,1700,1700,3400],
@@ -140,7 +140,7 @@ for i,row in enumerate([
 ["Риск-экспозиция EMV",163.3,"ЛЗ7 — моделирование"],
 ["Превышение EMV над 54 ч",109.3,"ЛЗ7 — не факт задержки"]
 ]):
-    for c,v in enumerate(row):capacity.write(i,c,v,hdr if i==0 else None)
+    for c,v in enumerate(row):capacity.write(i,c,v,h if i==0 else None)
 
 forecast = book.add_worksheet("Прогноз_ЛЗ6")
 forecast.set_column("A:A",20)
@@ -152,6 +152,6 @@ for i,row in enumerate([
  ["P85",8,"20.12.2026","Сценарий: +2 недели"],
  ["P95",9,"27.12.2026","Сценарий"]
 ]):
-    for c,v in enumerate(row):forecast.write(i,c,v,hdr if i==0 else None)
+    for c,v in enumerate(row):forecast.write(i,c,v,h if i==0 else None)
 
 book.close()
