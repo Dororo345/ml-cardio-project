@@ -1,0 +1,47 @@
+name: LZ15 - Export portfolio documents
+on:
+  push:
+    branches: [docs/lz15-final-portfolio-20261207]
+    paths:
+      - 'docs/portfolio/*.md'
+      - 'docs/portfolio/scripts/build_assets.py'
+      - '.github/workflows/lz15-portfolio-export.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install packages
+        run: python -m pip install --disable-pip-version-check python-docx==1.2.0 python-pptx==1.0.2 XlsxWriter==3.2.9
+      - name: Generate binary deliverables
+        run: python docs/portfolio/scripts/build_assets.py
+      - name: Verify cached Excel values
+        run: |
+          python - <<'PY'
+          import zipfile, xml.etree.ElementTree as ET
+          p = 'docs/portfolio/assets/LZ15_CardioPrognoz_Plan_Fact.xlsx'
+          with zipfile.ZipFile(p) as z:
+              root = ET.fromstring(z.read('xl/worksheets/sheet1.xml'))
+              ns = {'x': 'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
+              for cell, expected in (('E6', -1), ('E7', -3)):
+                  found = root.find(".//x:c[@r='" + cell + "']/x:v",ns)
+                  assert found is not None and float(found.text)==expected, (cell,found)
+          print('Cached E6=-1, E7=-3')
+          PY
+      - name: Commit generated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/portfolio/assets
+          if ! git diff --cached --quiet; then
+            git commit -m "docs(lz15): publish DOCX PPTX XLSX assets [skip ci]"
+            git push origin HEAD:refs/heads/docs/lz15-final-portfolio-20261207
+          else
+            echo "No changes"
+          fi
