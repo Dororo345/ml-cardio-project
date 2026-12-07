@@ -24,6 +24,25 @@
 | Извлечённые уроки | [Lessons Learned](LESSONS_LEARNED.md) | Документальная ретроспектива по evidence |
 | Демонстрация и интервью | [Гайд](DEMO_AND_INTERVIEW.md) | Воспроизводимый сценарий и вопросы |
 
+
+## Файлы, размещённые внутри этой ветки GitHub
+
+Автоматически сформированные **из Markdown-источников данного PR**, проверенные задачей [LZ15 Export](https://github.com/Dororo345/ml-cardio-project/actions/runs/47844234706):
+
+- [PowerPoint — 15 слайдов](assets/LZ15_CardioPrognoz_Defense.pptx)
+- [Word — итоговый отчёт](assets/LZ15_CardioPrognoz_Report_RU.docx)
+- [Excel — план/факт, формулы, реестр](assets/LZ15_CardioPrognoz_Plan_Fact.xlsx) (сохранённые кэши: E6 = −1, E7 = −3)
+- [Word — резюме](assets/LZ15_CardioPrognoz_Resume_RU.docx)
+- [Word — сценарий демонстрации и ответы на собеседовании](assets/LZ15_CardioPrognoz_Interview_RU.docx)
+
+Файлы теперь находятся **в ветке PR #53**; до одобрения и merge их нельзя называть частью \`main\`. Скрипт воспроизведения: [build_assets.py](scripts/build_assets.py).
+
+## Дополнительные проверки
+
+- [Подтверждённые результаты ИИ-функции ЛЗ12](LZ12_AI_FUNCTION_EVIDENCE.md) — обзор исходного отчёта; сам оригинал и архив демонстрации всё ещё вне main
+- [Репетиция, альтернативный показ, независимая приёмка](REHEARSAL_AND_HANDOFF.md) — чек-лист, без ложных отметок о проведении
+- [Резюме с прямыми ссылками](RESUME_PROFILE.md) — версия для профессионального профиля; LinkedIn не редактировался
+
 ## Открытые контрольные точки на дату среза
 
 - [Issue #46](https://github.com/Dororo345/ml-cardio-project/issues/46): требуется независимая UAT-приёмка.
