@@ -1,0 +1,153 @@
+{
+  "as_of": "2026-12-05",
+  "issues": {
+    "total": 31,
+    "closed": 13,
+    "open": 18
+  },
+  "prs": {
+    "total": 20,
+    "merged": 16,
+    "open": 3,
+    "closed_unmerged": 1
+  },
+  "throughput": [
+    {
+      "week": "02–08.11",
+      "closed": 8
+    },
+    {
+      "week": "09–15.11",
+      "closed": 5
+    },
+    {
+      "week": "16–22.11",
+      "closed": 0
+    },
+    {
+      "week": "23–29.11",
+      "closed": 0
+    },
+    {
+      "week": "30.11–06.12",
+      "closed": 0
+    }
+  ],
+  "milestones": [
+    {
+      "name": "Flask MVP",
+      "state": "Завершено",
+      "source": "https://github.com/Dororo345/ml-cardio-project/pull/13"
+    },
+    {
+      "name": "Авторизация, mock-МИС, CSV",
+      "state": "Завершено",
+      "source": "https://github.com/Dororo345/ml-cardio-project/pull/38"
+    },
+    {
+      "name": "CI/DORA baseline",
+      "state": "Завершено",
+      "source": "https://github.com/Dororo345/ml-cardio-project/pull/39"
+    },
+    {
+      "name": "Независимый UAT",
+      "state": "Открыто",
+      "source": "https://github.com/Dororo345/ml-cardio-project/issues/46"
+    },
+    {
+      "name": "PM-ассистент в main",
+      "state": "PR открыт",
+      "source": "https://github.com/Dororo345/ml-cardio-project/pull/51"
+    }
+  ],
+  "dora": {
+    "as_of": "2026-11-16",
+    "window_days": 30,
+    "df": 0.233,
+    "lt": 0.034,
+    "cfr": 0,
+    "ttr": null,
+    "n": 1,
+    "source": "https://github.com/Dororo345/ml-cardio-project/blob/main/docs/ops/LZ10_DORA.md"
+  },
+  "risks": [
+    {
+      "id": "R14-01",
+      "risk": "Независимый UAT не проведён",
+      "P": 3,
+      "I": 5,
+      "action": "Назначить проверяющего для 13 сценариев",
+      "source": "https://github.com/Dororo345/ml-cardio-project/issues/46"
+    },
+    {
+      "id": "R14-02",
+      "risk": "Ключевые изменения в открытом PR #45",
+      "P": 3,
+      "I": 4,
+      "action": "Получить review и проверки",
+      "source": "https://github.com/Dororo345/ml-cardio-project/pull/45"
+    },
+    {
+      "id": "R14-03",
+      "risk": "Нет независимого восстановления",
+      "P": 3,
+      "I": 4,
+      "action": "Проверить Down→Up и runbook",
+      "source": "https://github.com/Dororo345/ml-cardio-project/issues/49"
+    },
+    {
+      "id": "R14-04",
+      "risk": "Фактические расходы ЛЗ3 не подтверждены",
+      "P": 4,
+      "I": 3,
+      "action": "Уточнить фактический план/факт и расхождение строки поддержки в году 1",
+      "source": "Исходная финансовая модель ЛЗ3"
+    },
+    {
+      "id": "R14-05",
+      "risk": "Нет допуска к реальным медданным",
+      "P": 4,
+      "I": 5,
+      "action": "Не использовать идентифицируемые медданные",
+      "source": "https://github.com/Dororo345/ml-cardio-project/blob/main/docs/plan/dependencies.md"
+    }
+  ],
+  "dependencies": [
+    {
+      "dependency": "Внешний UAT",
+      "owner": "Заказчик/проверяющий",
+      "state": "Не назначен",
+      "blocks": "Приёмку"
+    },
+    {
+      "dependency": "Объединение PR #45",
+      "owner": "Review+CI",
+      "state": "PR открыт",
+      "blocks": "Закрытие #47/#48/#50"
+    },
+    {
+      "dependency": "Проверка runbook",
+      "owner": "Учебный стенд+проверяющий",
+      "state": "Открыто",
+      "blocks": "Recovery"
+    },
+    {
+      "dependency": "Согласование ИБ",
+      "owner": "ИБ/заказчик",
+      "state": "Не подтверждено",
+      "blocks": "Реальные медданные"
+    }
+  ],
+  "lz3_finance_added_on": "2026-12-08",
+  "budget": {
+    "planned_launch_kzt": 1500000,
+    "actual_kzt": null,
+    "three_year_tco_kzt": 2500000,
+    "annual_effect_from_year2_kzt": 1700000,
+    "three_year_roi": 0.36,
+    "npv_kzt": 392044.0536,
+    "payback_years": 2.25,
+    "source": "User-provided LZ3 business case, charter and financial model; estimates, not actual payments",
+    "note": "Original GitHub snapshot remains as of 05.12.2026; only financing evidence added 08.12.2026"
+  }
+}
