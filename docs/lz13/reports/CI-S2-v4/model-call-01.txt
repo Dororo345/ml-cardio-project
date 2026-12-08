@@ -1,0 +1,1 @@
+{"claims":[{"id":"issues_closed_at_end", "text":"Закрытых задач на конец периода — 4."}]}

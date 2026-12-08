@@ -1,0 +1,43 @@
+{
+  "reviewer": "ChatGPT/Codex",
+  "authority": "User delegated remaining work in this conversation on 2026-12-05",
+  "review_type": "AI-assisted technical verification; not independent human review",
+  "decision": "Approved by delegated AI agent for educational demonstration; human_review remains null",
+  "started_at": "2026-12-05T10:40:03.947946+00:00",
+  "finished_at": "2026-12-05T10:41:23.795473+00:00",
+  "session_elapsed_seconds": 79.84752980400003,
+  "timing_limit": "Wall time includes reading, tool waits and access checks; not an isolated human labor measurement. Not used in economy.",
+  "reports": [
+    {
+      "report": "S1-v4",
+      "claims_reviewed": 14,
+      "factual_errors": 0,
+      "style_errors": 0,
+      "generation_and_gate_seconds": 14.906725137999999,
+      "snapshot_sha256": "c6062b17f74031c9f9feef8677121b6471b3a3acf1afb8614762fd481efd2eb2"
+    },
+    {
+      "report": "S2-v4",
+      "claims_reviewed": 14,
+      "factual_errors": 0,
+      "style_errors": 0,
+      "generation_and_gate_seconds": 13.983691309999983,
+      "snapshot_sha256": "c6062b17f74031c9f9feef8677121b6471b3a3acf1afb8614762fd481efd2eb2"
+    },
+    {
+      "report": "current",
+      "claims_reviewed": 14,
+      "factual_errors": 0,
+      "style_errors": 0,
+      "generation_and_gate_seconds": 13.996396808999975,
+      "snapshot_sha256": "c6062b17f74031c9f9feef8677121b6471b3a3acf1afb8614762fd481efd2eb2"
+    }
+  ],
+  "collection_seconds_shared_batch": 6.218179980000002,
+  "artifact_sha256": "909c4a8fb1a93231e443dc40100e2f7a6d6b45f23dc6470baf508bd00846105e",
+  "workflow_run": "https://github.com/Dororo345/ml-cardio-project/actions/runs/47509161234",
+  "corrections_required": false,
+  "human_review": null,
+  "manual_baseline": null,
+  "development_labor_seconds": null
+}

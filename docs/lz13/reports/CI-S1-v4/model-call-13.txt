@@ -1,0 +1,1 @@
+{"claims":[{"id":"delivery_forecast", "text":"Прогноз сроков — нет данных."}]}

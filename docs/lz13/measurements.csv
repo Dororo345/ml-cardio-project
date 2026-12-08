@@ -1,0 +1,11 @@
+trial,phase,seconds,started_at,operator,status
+1,manual,,,,requires_human
+2,manual,,,,requires_human
+3,manual,,,,requires_human
+1,review,,,,requires_human
+2,review,,,,requires_human
+3,review,,,,requires_human
+1,correction,,,,requires_human
+2,correction,,,,requires_human
+3,correction,,,,requires_human
+0,development,,,,not_measured

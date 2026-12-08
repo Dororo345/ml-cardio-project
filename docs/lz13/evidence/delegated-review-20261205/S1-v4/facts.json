@@ -1,0 +1,79 @@
+{
+  "repository": "Dororo345/ml-cardio-project",
+  "start": "2026-11-07T13:17:47Z",
+  "end_exclusive": "2026-11-07T13:27:35Z",
+  "scope": [
+    14,
+    15,
+    16,
+    17
+  ],
+  "metrics": {
+    "issues_total": 4,
+    "issues_closed_at_end": 4,
+    "issues_open_at_end": 0,
+    "issues_completed_in_period": 4,
+    "issues_created_in_period": 0,
+    "issues_in_progress_confirmed": 0,
+    "issues_blocked_confirmed": 0,
+    "flow_status_coverage_complete": true,
+    "prs_merged_repository": 4,
+    "prs_open_repository_at_end": 0,
+    "deployments_created_repository": 0,
+    "deployments_success_at_end": 0,
+    "delay_causes": null,
+    "delivery_forecast": null
+  },
+  "completed": [
+    14,
+    15,
+    16,
+    17
+  ],
+  "issue_states": {
+    "17": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "16": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "15": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    },
+    "14": {
+      "state": "closed",
+      "blocked": false,
+      "in_progress": false
+    }
+  },
+  "merged_prs_repository": [
+    23,
+    24,
+    25,
+    26
+  ],
+  "open_prs_repository": [],
+  "sources": [
+    "https://github.com/Dororo345/ml-cardio-project/issues/17",
+    "https://github.com/Dororo345/ml-cardio-project/issues/16",
+    "https://github.com/Dororo345/ml-cardio-project/issues/15",
+    "https://github.com/Dororo345/ml-cardio-project/issues/14",
+    "https://github.com/Dororo345/ml-cardio-project/pull/26",
+    "https://github.com/Dororo345/ml-cardio-project/pull/25",
+    "https://github.com/Dororo345/ml-cardio-project/pull/24",
+    "https://github.com/Dororo345/ml-cardio-project/pull/23"
+  ],
+  "warnings": [],
+  "limitations": [
+    "PR и deployments посчитаны по репозиторию; задачи — по выбранному scope.",
+    "Закрытие Issue не подтверждает независимый DoD/UAT.",
+    "Отсутствие blocked/FLOW не доказывает отсутствие блокеров.",
+    "Удалённые Issues и удалённые/изменённые комментарии недоступны; Projects не реконструируется."
+  ]
+}
