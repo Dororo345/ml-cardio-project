@@ -97,11 +97,11 @@
     },
     {
       "id": "R14-04",
-      "risk": "ЛЗ3 финансовая модель не найдена",
+      "risk": "Фактические расходы ЛЗ3 не подтверждены",
       "P": 4,
       "I": 3,
-      "action": "Запросить утверждённый план/факт",
-      "source": "https://github.com/Dororo345/ml-cardio-project/blob/main/docs/ops/LZ10_RELEASE_PLAN.md"
+      "action": "Уточнить фактический план/факт и расхождение строки поддержки в году 1",
+      "source": "Исходная финансовая модель ЛЗ3"
     },
     {
       "id": "R14-05",
@@ -137,5 +137,17 @@
       "state": "Не подтверждено",
       "blocks": "Реальные медданные"
     }
-  ]
+  ],
+  "lz3_finance_added_on": "2026-12-08",
+  "budget": {
+    "planned_launch_kzt": 1500000,
+    "actual_kzt": null,
+    "three_year_tco_kzt": 2500000,
+    "annual_effect_from_year2_kzt": 1700000,
+    "three_year_roi": 0.36,
+    "npv_kzt": 392044.0536,
+    "payback_years": 2.25,
+    "source": "User-provided LZ3 business case, charter and financial model; estimates, not actual payments",
+    "note": "Original GitHub snapshot remains as of 05.12.2026; only financing evidence added 08.12.2026"
+  }
 }
